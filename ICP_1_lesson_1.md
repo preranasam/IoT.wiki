@@ -1,4 +1,4 @@
-# **Introduction**
+# **Introduction:**
 Our first session was about basics of the Arduino and how to use Arduino for flashing of LEDs. We had to setup the IDE for programming the Arduino and build basic LED circuit on the bread board. All the necessary hardware was available in the lab. First task was to flash the LEDs by the code provided to us. Second task was to modify the code and implement traffic light controller.
 
 # **Objective:**
@@ -21,8 +21,7 @@ Modify/check the circuit if the functionality differs, correct it and then imple
 7. We implemented the second task by modifying the code to implement the traffic light controller. First Red LED must glow, then Green and later yellow sequentially in a loop.
 
 # **Circuit Diagram:**
-
-
+![](https://i.ibb.co/mCKC4p8/Circuit-connection.jpg)
 
 # **Video:**
 1. [Individual ICP1 video](https://youtu.be/lBDJrCBWxME)
@@ -39,11 +38,12 @@ The tactile switch was provided with 5V and pull-up resistor of 10 Kohm. 220 ohm
 2. The logical sequence of the LEDs in traffic lights was correct but the physical location was not as expected so we corrected the physical sequence of the LEDs.
 3. We discussed that the increase in delay value is required and was set to 1000ms.
 
-# **Conclusion**
+# **Conclusion:**
 Through the lab session we learnt how to program the Arduino, interface LEDs and switch with it, reading/writing digital values to the pins of Arduino, instruction mode of programming. This was also a learning experience to create Github account and create wiki page.
 
-# **Github Links**
+# **Github Links:**
 
 1. [Prerana](https://github.com/preranasam/IoT/wiki/ICP_1_lesson_1)
 2. [Zeal](https://github.com/zealpatel1990/iot_fall_2019/wiki/ICP-1/)
 3. [Ashish](https://github.com/akkipant/IoT-Fall-2019/wiki/ICP_1)
+4. Shufeng Lee
