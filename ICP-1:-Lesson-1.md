@@ -1,4 +1,4 @@
-**# Introduction:**
+# **Introduction**
 Our first session was about basics of the Arduino and how to use Arduino for flashing of LEDs. We had to setup the IDE for programming the Arduino and build basic LED circuit on the bread board. All the necessary hardware was available in the lab. First task was to flash the LEDs by the code provided to us. Second task was to modify the code and implement traffic light controller.
 
 # **Objective:**
@@ -7,21 +7,25 @@ Our first session was about basics of the Arduino and how to use Arduino for fla
 3. Understand the working of Arduino, its input/output configurations. 
 4. Understand basic implementation of hardware circuit with discrete components like LEDs, resistors and switch.
 
-**# Approaches/Methods:**
+# **Approaches/Methods:**
 Our first approach was to first implement the circuit using LEDs, resistors and switch, then interface the output/input and power pins of Arduino to the circuit. Secondly, to incorporate the code in IDE and compile it, remove errors, then program the Arduino, check the functionality.
 Modify/check the circuit if the functionality differs, correct it and then implement the traffic light controller.
 
-**# Work Flow**
+# ** Work Flow**
 1. First we installed the IDE for Arduino. 
 2. Then we selected the required hardware: 220 ohm resistors, LEDs: red, green, yellow and tactile switch
 3. We first implemented the circuit for connecting 3 LEDs to the pins configured as outputs on the Arduino board, switch connection was used as input to provide interrupt. We provided the power and ground to the bread board through Arduino.
 4. At the beginning, we struggled with the implementation of the switch circuit on bread board. But eventually figured out the correct way to connect the switch. 
-5. The Arduino was connected to laptop using 
+5. The Arduino was connected to laptop using USB 2.0 cable. We compiled the code and programmed the Arduino.
+6. First task was to check the functionality of I/O port. When switch input is low (switch is OFF), the Green LED at pin 3 must glow and when switch input is 1 (switch is ON), the other 2 LEDs must flash alternately with the provided delay.
+7. We implemented the second task by modifying the code to implement the traffic light controller. First Red LED must glow, then Green and later yellow sequentially in a loop.
 
-**# Circuit Diagram**
+# ** Circuit Diagram**
 
-**# Parameters**
+![](Downloads)
 
-**# Evaluation and Discussion:**
+# ** Parameters**
 
-**# Conclusion**
+# ** Evaluation and Discussion:**
+
+# ** Conclusion**
