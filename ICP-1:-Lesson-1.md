@@ -22,10 +22,15 @@ Modify/check the circuit if the functionality differs, correct it and then imple
 
 # ** Circuit Diagram**
 
-![](Downloads)
 
 # ** Parameters**
+1. The LEDs operated on the output provided by the Arduino as per the logic.
+The switch was provided with 5V and pull-up resistor of 10 Kohm. 220 ohm resistors were used as current limiting resistors.
+2. Delay between the 
 
 # ** Evaluation and Discussion:**
+1. First we connected the switch in active high state. So we were getting complimentary output. then we corrected the connections so that the switch is active low state. 
+2. The logical sequence of the LEDs in traffic lights was correct but the physical location was not as expected so we corrected the physical sequence of the LEDs.
+3. We discussed that the increase in delay value is required and set it to 1000ms.
 
 # ** Conclusion**
