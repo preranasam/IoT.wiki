@@ -11,7 +11,7 @@ Our first session was about basics of the Arduino and how to use Arduino for fla
 Our first approach was to first implement the circuit using LEDs, resistors and switch, then interface the output/input and power pins of Arduino to the circuit. Secondly, to incorporate the code in IDE and compile it, remove errors, then program the Arduino, check the functionality.
 Modify/check the circuit if the functionality differs, correct it and then implement the traffic light controller.
 
-# ** Work Flow**
+# **Work Flow**
 1. First we installed the IDE for Arduino. 
 2. Then we selected the required hardware: 220 ohm resistors, LEDs: red, green, yellow and tactile switch
 3. We first implemented the circuit for connecting 3 LEDs to the pins configured as outputs on the Arduino board, switch connection was used as input to provide interrupt. We provided the power and ground to the bread board through Arduino.
@@ -20,19 +20,21 @@ Modify/check the circuit if the functionality differs, correct it and then imple
 6. First task was to check the functionality of I/O port. When switch input is low (switch is OFF), the Green LED at pin 3 must glow and when switch input is 1 (switch is ON), the other 2 LEDs must flash alternately with the provided delay.
 7. We implemented the second task by modifying the code to implement the traffic light controller. First Red LED must glow, then Green and later yellow sequentially in a loop.
 
-# ** Circuit Diagram**
+# **Circuit Diagram**
+
+# **Video**
 
 
-# ** Parameters**
+# **Parameters**
 1. The LEDs operated on the output provided by the Arduino as per the logic.
 The tactile switch was provided with 5V and pull-up resistor of 10 Kohm. 220 ohm resistors were used as current limiting resistors.
 2. Delay between the blinking of LEDs was provided as 1000ms.
 3. Instruction mode programming: Only two blocks were used in programming: setup and loop.  
 
-# ** Evaluation and Discussion:**
+# **Evaluation and Discussion:**
 1. First we connected the switch in active high state. So we were getting complimentary output. then we corrected the connections so that the switch is active low state. 
 2. The logical sequence of the LEDs in traffic lights was correct but the physical location was not as expected so we corrected the physical sequence of the LEDs.
 3. We discussed that the increase in delay value is required and was set to 1000ms.
 
-# ** Conclusion**
-Through the lab session we learnt how to program the Arduino, interface LEDs and switch with it, reading/writing digital values to the pins of Arduino, instruction mode of programming 
+# **Conclusion**
+Through the lab session we learnt how to program the Arduino, interface LEDs and switch with it, reading/writing digital values to the pins of Arduino, instruction mode of programming. This was also a learning experience to create Github account and create wiki page.
