@@ -19,23 +19,37 @@ Next, we had planned to interface WiFi module and connect the module to the mobi
 5. Next step was to interface the WiFi module using Software Serial. We checked for the pin diagram and connected the TX of the module to the GPIO pin 9 (Customized as RX) and RX of the module through the voltage divider to the 10 (Customized as TX).
 6. We then created the ThinkSpeak account, and on Channels tab we created a new Channel. Named the field "Heart_Beat" and saved the channel. 
 7. We then had to create the "Hotspot" for the module using mobile phone. We were not seeing any devices connected on the Hotspot and had to debug the connections. There was some issue with the code.
-8. We modified the ........... to be continued.
+8. We 
 
-# **Circuit Diagram:**
+# **Pin Diagram:**
 ![Pin Diagram of ESP8266](https://i.ibb.co/frLCDsq/Pin-diagram-ESP8266.png)
 
-Fig 1. Pin Diagram of ESP8266
+Fig. 1. ESP8266
+
+![Arduino Pinout](https://i.ibb.co/m4XGm0G/Arduino-Pin-Diagram.png)
+
+Fig. 2. Arduino Uno
+
+# **LCD Connection Diagram**
+![LCD Connections](https://i.ibb.co/LPC6vTY/Circuit-Diagram-ICP2.png)
 
 
-
+# **Circuit Diagram:**
+![Circuit_Diagram](https://i.ibb.co/D732k42/Circuit-Diagram-ICP2.png)
 
 # **Parameters:**
+Resistors used for voltage divider=220ohm.
+Heartbeat average value:
+Upper threshold:110
+Lower threshold:90
 
 # **Evaluation and Discussion:**
 1. We were initially trying to get the heart beat data onto the LCD but had not installed the library for liquid Crystal. We then downloaded the "LiquidCrystal_PCF8574.h" library and were able to display data to LCD using "lcd.print" function.
 2. At later stage, we had connected the TX/RX of the WiFi module to the TX/RX of the Arduino but, the code had used Software Serial i.e. customized GPIO pins 9 and 10 for the TX/RX functions. Hence, we were unable to connect the WiFi module to the Arduino. We then corrected the connections, but still were not able to connect the WiFi module on the phone Hotspot.
+3. We modified the given code and were able to c
 
 # **Conclusion:**
+Through this practical session, we learnt the interface between LCD and Arduino. How to read Analog input and send data to LCD through I2C. We also learnt the interfacing of WiFi module and how to load data on ThinkSpeak. 
 
 # **Github Links:**
 
