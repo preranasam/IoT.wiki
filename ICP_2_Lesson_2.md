@@ -12,13 +12,23 @@ Our approach was to first interface LCD with the Arduino. Check if the interface
 Next, we had planned to interface WiFi module and connect the module to the mobile hotspot by configuring the SSID and password in the code. Then, do the code modifications to implement the threshold and indications through LEDs. 
 
 # **Workflow:**
-1. 
+1. First, we interfaced the LCD module having I2C adapter (PCF8574) with the Arduino using SCL, SDA, VCC=5V and GND.
+2. Then we executed the "Hello World" program to check if LCD is working.
+3. The Pulse Sensor was interfaced with the Arduino at Pin A0. Red wire connected to 5V, Black to GND and blue to the A0 Analog Pin.
+4. Using AnalogRead function we displayed the heart beat data onto the LCD. 
+5. Next step was to interface the WiFi module. We checked for the pin diagram and connected the TX of the module to the GPIO pin 9 (Customized as RX) and RX of the module through the voltage divider to the 10 (Customized as TX).
+6. We then created the ThinkSpeak account, and on Channels tab we created a new Channel. Named the field "Heart_Beat" and saved the channel. 
 
 # **Circuit Diagram:**
+![Pin Diagram of ESP8266](https://i.ibb.co/frLCDsq/Pin-diagram-ESP8266.png)
+
+Fig 1. Pin Diagram of ESP8266
 
 # **Parameters:**
 
 # **Evaluation and Discussion:**
+1. We were initially trying to get the heart beat data onto the LCD but had not installed the library for liquid Crystal. We then downloaded the "LiquidCrystal_PCF8574.h" library and were able to display data to LCD using "lcd.print" function.
+2. At later stage, we had connected the TX/RX of the WiFi module to the TX/RX of the Arduino but, the code had used customized GPIO pins 9 and 10 for the TX/RX functions. Hence, we were unable to connect the WiFi module to the Arduino.  
 
 # **Conclusion:**
 
