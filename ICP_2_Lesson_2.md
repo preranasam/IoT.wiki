@@ -39,8 +39,11 @@ Fig. 2. Arduino Uno
 
 # **Parameters:**
 Resistors used for voltage divider=220ohm.
+
 Heartbeat average value:
+
 Upper threshold:110
+
 Lower threshold:90
 
 # **Evaluation and Discussion:**
