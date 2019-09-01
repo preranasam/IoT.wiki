@@ -1,5 +1,5 @@
 # **Introduction :**
-The second session was about implementation of heartbeat monitoring over internet using Arduino and ThinkSpeak. In this session, the importance of heartbeat monitoring was discussed and how interfacing it with internet helps in accessing the data remotely. we had to implement a hardware consisting of Pulse Sensor, interface it with Arduino and upload the data on the IoT cloud: ThinkSpeak. This ICP had 4 parts. 3 of which were for full assessment and 4th for bonus points. 
+The second session was about implementation of heartbeat monitoring over internet using Arduino and ThinkSpeak. In this session, the importance of heartbeat monitoring was discussed and how interfacing it with internet helps in accessing the data remotely. We had to implement a hardware consisting of Pulse Sensor, interface it with Arduino and upload the data on the IoT cloud: ThinkSpeak. This ICP had 4 parts. 3 of which were for full assessment and 4th for bonus points. 
 
 # **Objectives :**
 Part1: Assemble hardware on bread board for heart beat monitoring using Pulse Sensor, LCD and Arduino.
@@ -15,12 +15,12 @@ Next, we had planned to interface WiFi module and connect the module to the mobi
 1. First, we interfaced the LCD module having I2C adapter (PCF8574) with the Arduino using SCL, SDA, VCC=5V and GND.
 2. Then we executed the "Hello World" program to check if LCD is working.
 3. The Pulse Sensor was interfaced with the Arduino at Pin A0. Red wire connected to 5V, Black to GND and blue to the A0 Analog Pin.
-4. Using AnalogRead function we displayed the heart beat data onto the LCD. 
+4. Using AnalogRead function we displayed the heartbeat data onto the LCD. 
 5. Next step was to interface the WiFi module using Software Serial. We checked for the pin diagram and connected the TX of the module to the GPIO pin 9 (Customized as RX) and RX of the module through the voltage divider to the 10 (Customized as TX).
 6. We then created the ThinkSpeak account, and on Channels tab we created a new Channel. Named the field "Heart_Beat" and saved the channel. 
-7. We then had to create the "Hotspot" for the module using mobile phone. We were not seeing any devices connected on the Hotspot and had to debug the connections. There was some issue with the code.
+7. We then had to create the hotspot for the module using mobile phone. We were not seeing any devices connected on the hotspot and had to debug the connections. There was some issue with the code.
 8. We modified code given by professor by removing the code related to switches, setting threshold for rest logic (reset if value goes below 50 and above 150), changing the threshold levels for red and Green LEDs and to include the SSID and password of our hotspot.
-9. We verified the functionality by programming the Arduino and were able to upload the data on ThinSpeak and plot graph.
+9. We verified the functionality by programming the Arduino and were able to upload the data on ThinkSpeak and plot graph.
 
 # **Pin Diagram :**
 ![Pin Diagram of ESP8266](https://i.ibb.co/frLCDsq/Pin-diagram-ESP8266.png)
