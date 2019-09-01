@@ -62,7 +62,7 @@ Through this practical session, we learnt the interface between LCD and Arduino,
 
 # **Github Links :**
 
-1. [Prerana](https://github.com/preranasam/IoT/wiki)
+1. [Prerana](https://github.com/preranasam/IoT/wiki/ICP_2_Lesson_2)
 2. [Zeal](https://github.com/zealpatel1990/iot_fall_2019/wiki)
 3. [Ashish](https://github.com/akkipant/IoT-Fall-2019/wiki)
 
