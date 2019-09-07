@@ -19,6 +19,7 @@ Our approach was to take one sensor at a time, interface it to Arduino and displ
 
 # ** Block Diagram:**
 
+
 # **Circuit Diagram:**
 
 # **Video :**
