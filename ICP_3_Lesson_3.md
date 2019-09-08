@@ -63,6 +63,6 @@ UV Sensor: Index 0 (since, readings taken inside room)
 # **Conclusion :**
 
 # **Github Links :**
-1. [Prerana](https://github.com/preranasam/IoT/wiki/ICP_2_Lesson_2)
+1. [Prerana](https://github.com/preranasam/IoT/wiki/ICP_3_Lesson_3)
 2. [Zeal](https://github.com/zealpatel1990/iot_fall_2019/wiki)
 3. [Ashish](https://github.com/akkipant/IoT-Fall-2019/wiki)
