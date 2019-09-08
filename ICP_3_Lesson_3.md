@@ -19,6 +19,7 @@ Our approach was to take one sensor at a time, interface it to Arduino and displ
 3. Later, we connected the Light Sensor by connecting data line to A0 analog pin, VDD=5V and GND. After, covering the Photo-triode with hands, value displayed is 0.
 4. Then, we interfaced Dust sensor by connecting data line to D8 digital pin (used as pulse input), VDD=5V and GND. It displays the concentration of dust in air.
 5. Lastly, we connected the UV sensor by connecting data pin to A0 analog pin. Inside the room it will display 0 value due to unavailability of sun light.  
+6. We integrated the code for all sensors together with the WiFi module. All the fields were pushed to the ThinkSpeak server.  
 
 # **Block Diagram:**
 ![Block Diagram-Weather Station](https://i.ibb.co/QbBkNX2/Block-diagram-ICP3.png)
