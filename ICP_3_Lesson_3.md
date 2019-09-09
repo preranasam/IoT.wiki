@@ -30,7 +30,7 @@ e. Barometer --> SDA & SCL
 ![Block Diagram-Weather Station](https://i.ibb.co/QbBkNX2/Block-diagram-ICP3.png)
 
 # **Circuit Diagram:**
-[Circuit connections](https://i.ibb.co/f08d1KN/Circuit-connections-ICP3.png)
+![Circuit Connections](https://i.ibb.co/f08d1KN/Circuit-connections-ICP3.png)
 
 # **Video :**
 1. [Temperature_Humidity_Sensor](https://www.youtube.com/watch?v=2LkjPAX5Q4w)
@@ -62,7 +62,7 @@ UV Sensor: Index 0 (since readings taken inside room)
 
 # **Evaluation and Discussion:**
 1. We were facing difficulties in interfacing with the WiFi module, even after successfully connecting with the Arduino in ICP2. Hence, we completed the interface with LCD and displayed values of all sensors.
-2. We changed the ESP8266 module but were still facing the issue. Later, we worked on at home and were successful to achieve WiFi connection (with the same connections).
+2. We changed the ESP8266 module but were still facing the issue. Later, we worked on it at home and were successful to achieve WiFi connection (with the same connections).
 3. While implementing integrated code, we changed the input pin of light sensor to A1 as it was already used for UV Sensor.
 
 # **Conclusion :**
