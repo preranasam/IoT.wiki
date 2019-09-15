@@ -1,11 +1,19 @@
 # **Introduction:**
-This practical was about interfacing a Bluetooth module with Arduino and controlling a LED with an Android application. The "MIT App Inventor 2" was introduced to develop a simple application and download it on phone. This App controlled the ON/OFF operation of LED.
+This practical was about interfacing a Bluetooth module with Arduino and controlling a LED with an Android application. The "MIT App Inventor 2" was introduced to develop a simple application and download it on the phone. 
 
 # **Objectives:**
+The first objective was to interface the Bluetooth module with Arduino, develop a simple App to control LED in MIT Inventor 2 and control it's ON/OFF functionality.
+This App controlled the ON/OFF operation of LED. The second part, was interfacing any sensor with the WiFi module and displaying data on App and getting notifications if value exceeds limit.
 
 # **Approaches/Methods:**
+Our first approach was to connect the Bluetooth module with the Arduino. Then, connect the LED at the output of Arduino. The second task was to develop an Android App using MIT Inventor 2 and download the same on an Android phone to control the LED. After completing the Bluetooth interface, we proceeded with the WiFi interface to display data on App.
 
 # **Workflow:**
+1. Connect the Bluetooth Module to the Arduino. Connect TX --> to Arduino's RX, RX --> Tx, VCC=5V and GND.
+2. Connect LED at the output of digital pin 8.
+3. Log in to the 'MIT Inventor 2' website. Create a new project, name it. Create screen 'Designer' tab as per the steps mentioned. 
+4. In 'Blocks' tab drag and drop the coding blocks, in order to activate the screen and connect with the Arduino.
+5. Download the 'MIT AI2 Companion' App on the phone from Google Play Store. Download the .apk file to the phone by Build--> App (provide QR code for .apk). In the phone's Bluetooth Settings, connect to the Bluetooth module. It will then be displayed in the MIT Inventor app. Connect to it and control the video. 
 
 # **Circuit Diagram:**
 
