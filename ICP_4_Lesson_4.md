@@ -14,14 +14,21 @@ Our first approach was to connect the Bluetooth module with the Arduino. Then, c
 3. Log in to the 'MIT Inventor 2' website. Create a new project, name it. Create the screen in 'Designer' tab as per the steps mentioned. 
 4. In 'Blocks' tab drag and drop the coding blocks, in order to activate the screen and connect with the Arduino.
 5. Download the 'MIT AI2 Companion' App on the phone from Google Play Store. Download the .apk file to the phone by Build--> App (provide QR code for .apk). In the phone's Bluetooth Settings, connect to the Bluetooth module. It will then be displayed in the MIT Inventor app after clicking on the "Bluetooth Connect" icon. Connect to it and control the ON/OFF function of LED by clicking on the ON and OFF symbol on the app. Capture the video. 
-6. Then, we proceeded to next part of sending temperature sensor data to app using WIFI. We connected the WiFi module as done for 2nd ICP.
-7. Followed the steps to develop the MIT app inventer screen like the for Bluetooth.
+6. Then, we proceeded to the next part of sending temperature sensor data to the app using WIFI. We connected the WiFi module as done for 2nd ICP.
+7. We followed the steps to develop the MIT app inventer screen for WIFI. The circuit diagram is like ICP3 for temperature sensor and WIFI interface.
 
 # **Circuit Diagram:**
+
+Bluetooth Circuit Diagram
+
 ![Circuit_Diagram](https://i.ibb.co/FwYQmSm/Circuit-diagram.png)
 
+WiFi Circuit Diagram
+
+![WiFi_circuit](https://i.ibb.co/tqJwd4B/Wi-Fi-circuit.png)
+
 # **Parameters :**
-The bluetooth name of module is : DSD TECH HC-06
+The Bluetooth name of the module is: DSD TECH HC-06
 LED : Red 
 Resistor: 220 ohm
 App developed in : MIT App Inventor
@@ -32,11 +39,12 @@ App developed in : MIT App Inventor
 
 
 # **Evaluation and Discussion:**
-1. Initially we had received bad bluetooth module, hence we were unable to connect to the module and spent most of the time on changing the code. 
-2. We connected our app to the other team's module to turn bluetooth ON/OFF
-3. But, finally we replaced the module and were successful in completing the ICP. 
+1. Initially we had received bad Bluetooth module, hence we were unable to connect to the module and spent most of the time on changing the code. 
+2. We connected our app to the other team's module to turn Bluetooth ON/OFF
+3. But, finally, we replaced the module and were successful in completing the ICP. 
 
 # **Conclusion :**
+Through this session, we learned to interface the Bluetooth module with Arduino, design Android app using MIT App Inventor and control the hardware using Bluetooth/WiFi interface. The MIT App inventor is an interesting tool to develop apps using drag and drop method.
 
 
 
