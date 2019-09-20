@@ -11,15 +11,24 @@ Our first approach was to connect the Bluetooth module with the Arduino. Then, c
 # **Workflow:**
 1. Connect the Bluetooth Module to the Arduino. Connect TX --> to Arduino's RX, RX --> Tx, VCC=5V and GND.
 2. Connect LED at the output of digital pin 8.
-3. Log in to the 'MIT Inventor 2' website. Create a new project, name it. Create screen 'Designer' tab as per the steps mentioned. 
+3. Log in to the 'MIT Inventor 2' website. Create a new project, name it. Create the screen in 'Designer' tab as per the steps mentioned. 
 4. In 'Blocks' tab drag and drop the coding blocks, in order to activate the screen and connect with the Arduino.
-5. Download the 'MIT AI2 Companion' App on the phone from Google Play Store. Download the .apk file to the phone by Build--> App (provide QR code for .apk). In the phone's Bluetooth Settings, connect to the Bluetooth module. It will then be displayed in the MIT Inventor app. Connect to it and control the video. 
+5. Download the 'MIT AI2 Companion' App on the phone from Google Play Store. Download the .apk file to the phone by Build--> App (provide QR code for .apk). In the phone's Bluetooth Settings, connect to the Bluetooth module. It will then be displayed in the MIT Inventor app after clicking on the "Bluetooth Connect" icon. Connect to it and control the ON/OFF function of LED by clicking on the ON and OFF symbol on the app. Capture the video. 
 
 # **Circuit Diagram:**
+![Circuit_Diagram](https://i.ibb.co/FwYQmSm/Circuit-diagram.png)
 
 # **Parameters :**
+The bluetooth name of module is : DSD TECH HC-06
+LED : Red 
+Resistor: 220 ohm
+App developed in : MIT App Inventor
+
 
 # **Evaluation and Discussion:**
+1. Initially we had received bad bluetooth module, hence we were unable to connect to the module and spent most of the time on changing the code. 
+2. We connected our app to the other team's module to turn bluetooth ON/OFF
+3. But, finally we replaced the module and were successful in completing the ICP. 
 
 # **Conclusion :**
 
