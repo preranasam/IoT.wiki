@@ -35,13 +35,13 @@ App developed in : MIT App Inventor
 
 # **Video**
 1. [Bluetooth_Connection](https://www.youtube.com/watch?v=WgC4QLwkMwE&feature=youtu.be)
-2. 
-
+2. [WiFi_Connection_Android_app](https://www.youtube.com/watch?v=4G1RyLwSZHc&feature=youtu.be)
 
 # **Evaluation and Discussion:**
 1. Initially we had received bad Bluetooth module, hence we were unable to connect to the module and spent most of the time on changing the code. 
 2. We connected our app to the other team's module to turn Bluetooth ON/OFF
 3. But, finally, we replaced the module and were successful in completing the ICP. 
+4. The second part of ICP was difficult and implementing the code was challenge.
 
 # **Conclusion :**
 Through this session, we learned to interface the Bluetooth module with Arduino, design Android app using MIT App Inventor and control the hardware using Bluetooth/WiFi interface. The MIT App inventor is an interesting tool to develop apps using drag and drop method.
