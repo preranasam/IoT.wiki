@@ -27,13 +27,13 @@ WiFi Circuit Diagram
 
 ![WiFi_circuit](https://i.ibb.co/tqJwd4B/Wi-Fi-circuit.png)
 
-# **Parameters :**
+# **Parameters:**
 The Bluetooth name of the module is: DSD TECH HC-06
-LED : Red 
+LED: Red 
 Resistor: 220 ohm
-App developed in : MIT App Inventor
+App development tool: MIT App Inventor
 
-# **Video**
+# **Video:**
 1. [Bluetooth_Connection](https://www.youtube.com/watch?v=WgC4QLwkMwE&feature=youtu.be)
 2. [WiFi_Connection_Android_app](https://www.youtube.com/watch?v=4G1RyLwSZHc&feature=youtu.be)
 
@@ -41,10 +41,13 @@ App developed in : MIT App Inventor
 1. Initially we had received bad Bluetooth module, hence we were unable to connect to the module and spent most of the time on changing the code. 
 2. We connected our app to the other team's module to turn Bluetooth ON/OFF
 3. But, finally, we replaced the module and were successful in completing the ICP. 
-4. The second part of ICP was difficult and implementing the code was challenge.
+4. The second part of ICP was difficult and implementing the code was a challenge.
 
-# **Conclusion :**
+# **Conclusion:**
 Through this session, we learned to interface the Bluetooth module with Arduino, design Android app using MIT App Inventor and control the hardware using Bluetooth/WiFi interface. The MIT App inventor is an interesting tool to develop apps using drag and drop method.
 
-
+# **Github Links:**
+1. [Prerana](https://github.com/preranasam/IoT/wiki/ICP_4_Lesson_4)
+2. [Zeal](https://github.com/zealpatel1990/iot_fall_2019/wiki/ICP-4)
+3. [Ashish](https://github.com/akkipant/IoT-Fall-2019/wiki)
 
