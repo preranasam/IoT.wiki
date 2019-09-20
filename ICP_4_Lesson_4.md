@@ -6,7 +6,7 @@ The first objective was to interface the Bluetooth module with Arduino, develop 
 This App controlled the ON/OFF operation of LED. The second part, was interfacing any sensor with the WiFi module and displaying data on App and getting notifications if value exceeds limit.
 
 # **Approaches/Methods:**
-Our first approach was to connect the Bluetooth module with the Arduino. Then, connect the LED at the output of Arduino. The second task was to develop an Android App using MIT Inventor 2 and download the same on an Android phone to control the LED. After completing the Bluetooth interface, we proceeded with the WiFi interface to display data on App.
+Our first approach was to connect the Bluetooth module with the Arduino. Then, connect the LED at the output of Arduino. The second task was to develop an Android App using MIT Inventor 2 and download the same on an Android phone to control the LED. After completing the Bluetooth interface, we proceeded with the WiFi interface to display data on App. We developed the WiFi app for interfacing temperature sensor using MIT App Inventor.
 
 # **Workflow:**
 1. Connect the Bluetooth Module to the Arduino. Connect TX --> to Arduino's RX, RX --> Tx, VCC=5V and GND.
@@ -14,6 +14,8 @@ Our first approach was to connect the Bluetooth module with the Arduino. Then, c
 3. Log in to the 'MIT Inventor 2' website. Create a new project, name it. Create the screen in 'Designer' tab as per the steps mentioned. 
 4. In 'Blocks' tab drag and drop the coding blocks, in order to activate the screen and connect with the Arduino.
 5. Download the 'MIT AI2 Companion' App on the phone from Google Play Store. Download the .apk file to the phone by Build--> App (provide QR code for .apk). In the phone's Bluetooth Settings, connect to the Bluetooth module. It will then be displayed in the MIT Inventor app after clicking on the "Bluetooth Connect" icon. Connect to it and control the ON/OFF function of LED by clicking on the ON and OFF symbol on the app. Capture the video. 
+6. Then, we proceeded to next part of sending temperature sensor data to app using WIFI. We connected the WiFi module as done for 2nd ICP.
+7. Followed the steps to develop the MIT app inventer screen like the for Bluetooth.
 
 # **Circuit Diagram:**
 ![Circuit_Diagram](https://i.ibb.co/FwYQmSm/Circuit-diagram.png)
@@ -23,6 +25,10 @@ The bluetooth name of module is : DSD TECH HC-06
 LED : Red 
 Resistor: 220 ohm
 App developed in : MIT App Inventor
+
+# **Video**
+1. [Bluetooth_Connection](https://www.youtube.com/watch?v=WgC4QLwkMwE&feature=youtu.be)
+2. 
 
 
 # **Evaluation and Discussion:**
