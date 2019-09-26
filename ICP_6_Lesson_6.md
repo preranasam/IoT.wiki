@@ -25,5 +25,12 @@
 # **Parameters:**
 
 # **Video:**
+1. Demo of Switch Function and Change Node Function
+
+   [Switch_Node_Change_Node](https://youtu.be/nM7kBdDlA3Q)
+2. Demo of Range Function
+
+   [Range_Demo](https://youtu.be/GSaech2ZHOM)
+3. 
 
 # **Evaluation and Discussion:**
