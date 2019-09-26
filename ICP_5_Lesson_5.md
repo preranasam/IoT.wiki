@@ -11,13 +11,19 @@ Our approach was to first create a user account on OpenWeatherMap. Then, create 
 
 # **Workflow:**
 1. We first created a user account on OpenWeatherMap. Obtained the API key for it.
-2. We installed Node-Red through command window. Type following commands: 
-npm
-npm install -g --unsafe-perm node-red
-node-red
-In browser open http://localhost:1880
+2. We installed Node-Red through command window. Type following commands:
+ 
+   npm
+
+   npm install -g --unsafe-perm node-red
+
+   node-red
+
+   In browser open http://localhost:1880
+
 3. We created a node to get the weather data after installing the OpenWeather node. In Command window type:
-npm install node-red-node-openweathermap
+
+   npm install node-red-node-openweathermap
 4. Then we added an E-Mail output node from the social section. 
 5. We changed the settings in g-mail to set a 2-way authentication from the "Google Account-->Security" and to set an app password. We configured the node with the Email address and the app password.
 6. We then added a debug node and deployed the flow. We verified the output. We then added a 'functions' node to extract only the description from OpenWeatherMap and send it as an output. The function is written in JavaScript.
@@ -32,6 +38,7 @@ npm install node-red-node-openweathermap
 2. For extracting the description, use msg.payload = msg.payload.description. 
 
 # **Video:**
+[Sending_Email_and_Tweet_through_Node-Red](https://www.youtube.com/watch?v=VtF_FUyWhaU&feature=youtu.be)
 
 # **Evaluation and Discussion:**
 1. Initially the Node-Red was not accepting the API key of OpenWeathermap. There was some error while setting the city name and country. We tried to paste API key multiple times and changing the text format to all lowercase, all uppercase, etc. formats and finally succeeded with the all-lowercase format for city name.
