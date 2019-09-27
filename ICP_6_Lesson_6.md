@@ -4,7 +4,7 @@ This lab introduced various function nodes like Switch, Change, Range, RBE, and 
 2. Change node will change the input to the output set in the Change Node.
 3. Range Node will change the range of the input values. It can be used to scale up or scale down values.
 4. RBE Node will give output only if it is different from the previous input. You can set the tolerance for the same. In the demo you will see that when value is greater than 10% of previous value, it will display in the payload.
-5. 
+5. HTTP is the transfer protocol to transfer webpages from server to browser and HTML is the language which converts normal text to hypertext.   
 
 # **Objectives:**
 1. To provide demos of function nodes like Switch, Change, Range, RBE, and input/output nodes related to WebSocket, HTML, and MQTT.
@@ -38,20 +38,46 @@ Our approach was to execute the examples step by step. First, we started with th
 2. Pull an RBE function and set it to "block unless value is greater than" in the mode tab. Set any percent value.
 3. Deploy the code and activate the inject. It will block the values which are less than 10% the previous value and only display values greater than 10%.
 
+## HTTP:
+1. Place a HTTP input node and HTTP output node. Configure the input node to set the URL for Webpage.
+2. Add a template function node to input and write the HTML code to create "Hello Roos IOT World" as header.
+3. Place output HTTP node. After, deploying code, open browser window and type http://localhost:1880/typeURL.
+4. The webpage is created.
+
+## WebSocket:
+1. Place input and output WebSocket nodes.
+2. Connect inject node to input and debug node to output WebSocket node.
+3. Select the "Connect to" option and type URL of a public WebSocket tester link https://www.websocket.org/echo.html to test the connection.
+4. Check the output in debug window.
+
 # **Flow Diagram:**
-1. Switch Node Demo
+1. Switch Node 
 
 ![SwitchNode](https://i.ibb.co/58fLrfq/Random-number-generator.png)
 
-2. Change Node Demo
+2. Change Node 
 
 ![ChangeNode](https://i.ibb.co/92SVynR/Change-Node-Demo.png)
 
-3. Range Node Demo
+3. Range Node 
 
 ![RangeDemo](https://i.ibb.co/JpXk4h2/Range-Demo2.png)
 
-4. 
+4. RBE Node Demo
+
+![RBE](https://i.ibb.co/0mDF0TM/RBE-demo.png)
+
+5. HTTP Node Demo
+
+![HTTP](https://i.ibb.co/B4bfYfx/HTTP-Demo.png)
+![HTTP_file](https://i.ibb.co/6twKhD9/HTTP-image-file-Flow.png)
+
+6. WebSocket Demo
+
+![WebSocket](https://i.ibb.co/yPjpfrN/Web-Socket-Demo.png)
+
+
+
 
 # **Parameters:**
 
@@ -62,6 +88,15 @@ Our approach was to execute the examples step by step. First, we started with th
 2. Demo of Range Function
 
    [Range_Demo](https://youtu.be/GSaech2ZHOM)
-3. 
+3. Demo of RBE Function
+
+   [RBE](https://youtu.be/JLnAp-iMZiY)
+4. Demo of HTTP Input Output Nodes
+
+   [HTTP](https://www.youtube.com/watch?v=P2qQmorNchk)
+5. Demo of WebSocket input output
+
+   [WebSocket](https://youtu.be/9ddPvLPKv2g)
+   
 
 # **Evaluation and Discussion:**
