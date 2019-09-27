@@ -56,6 +56,8 @@ Our approach was to execute the examples step by step. First, we started with th
 3. For MQTT Client, install any client. We installed the MQTT.fx client. Configure the client.
 4. From the installation folder of Hivemq, run the "run.bat" file. This will activate the broker.
 5. Configure the inject node to string. Setting the "Topic" of the input node is critical in MQTT. Create a folder  structure "iot/icp5" in "Topic". Type the required string. 
+6. In the MQTT output node, set the server address as 127.0.0.1:1883, which is the broker address and port number.
+7. Once the client and broker are active, MQTT gets connected after deploying the flow.
 
 # **Flow Diagram:**
 1. Switch Node 
@@ -83,6 +85,11 @@ Our approach was to execute the examples step by step. First, we started with th
 
 ![WebSocket](https://i.ibb.co/yPjpfrN/Web-Socket-Demo.png)
 
+7. MQTT Demo
+
+![MQTT](https://i.ibb.co/26G349Q/MQTT-flow.png)
+
+
 # **Parameters:**
 All the parameters are mentioned in the video and flow diagrams.
 
@@ -102,8 +109,12 @@ All the parameters are mentioned in the video and flow diagrams.
 5. Demo of WebSocket input output
 
    [WebSocket](https://youtu.be/9ddPvLPKv2g)
+6. Demo of MQTT with Hivemq broker and MQTT.fx client
+   
+   [MQTT](https://youtu.be/i9E5cUeW0f0)
    
 # **Evaluation and Discussion:**
 The MQTT connection was difficult as it required installations of 2-3 software. It required JAVA 11+ and an MQTT broker and a client. Configuring the "Topic" was confusing but later we figured out the correct method.
 
 # **Conclusion:**
+From this lab, we learned various nodes of Node-Red. The MQTT initial setup was difficult but ultimately was a good learning experience. We learned to configure the WebSocket and create HTTP page with Node-red.  
