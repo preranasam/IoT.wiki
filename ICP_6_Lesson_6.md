@@ -4,7 +4,9 @@ This lab introduced various function nodes like Switch, Change, Range, RBE, and 
 2. Change node will change the input to the output set in the Change Node.
 3. Range Node will change the range of the input values. It can be used to scale up or scale down values.
 4. RBE Node will give output only if it is different from the previous input. You can set the tolerance for the same. In the demo you will see that when value is greater than 10% of previous value, it will display in the payload.
-5. HTTP is the transfer protocol to transfer webpages from server to browser and HTML is the language that converts normal text to hypertext.   
+5. HTTP is the transfer protocol to transfer webpages from server to browser and HTML is the language that converts normal text to hypertext.
+6. WebSocket is a full-duplex communication protocol that works on a single TCP connection. 
+7. MQTT is a lightweight protocol for connecting sensors over the internet.   
 
 # **Objectives:**
 1. To provide demos of function nodes like Switch, Change, Range, RBE, and input/output nodes related to WebSocket, HTML, and MQTT.
@@ -117,4 +119,4 @@ All the parameters are mentioned in the video and flow diagrams.
 The MQTT connection was difficult as it required installations of 2-3 software. It required JAVA 11+ and an MQTT broker and a client. Configuring the "Topic" was confusing but later we figured out the correct method.
 
 # **Conclusion:**
-From this lab, we learned various nodes of Node-Red. The MQTT initial setup was difficult but ultimately was a good learning experience. We learned to configure the WebSocket and create HTTP page with Node-red.  
+From this lab, we learned various nodes of Node-Red. The MQTT initial setup was difficult but ultimately was a good learning experience. We learned to configure the WebSocket and create HTTP page with Node-red along with the Switch, Range and Change function nodes.  
