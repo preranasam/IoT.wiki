@@ -12,6 +12,9 @@
 # **Parameters:**
 
 # **Video:**
+1. [Creating-Lower-case-node](https://youtu.be/_fooCJ8EZIE)
+2. [Creating-temperature-conversion-node](https://youtu.be/FXREszPoc30)
+3. [LED_Toggle_Arduino_with_Node-red](https://www.youtube.com/watch?v=mXyMoVgfBkE)
 
 # **Evaluation and Discussion:**
 
