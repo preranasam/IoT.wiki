@@ -69,10 +69,10 @@ Our approach was to execute each objective step by step. We first learned to cre
    
 
 # **Evaluation and Discussion:**
-Creating custom nodes requires knowledge of JavaScript and HTML. Hence, creating modules wand compiling it was a little difficult at the beginning. For me, the "Install" command was not working to create a custom node. So, I have used the "Link" command. "Install" command worked for the other 2 teammates. Also, the Arduino sometimes takes time to connect through serial port to Arduino.
+Creating modules in JavaScript, writing an HTML code, and compiling it was a little difficult at the beginning. For me, the "Install" command was not working to create a custom node. So, I have used the "Link" command. "Install" command worked for the other 2 teammates. Also, the Arduino sometimes takes time to connect through serial port to Arduino.
 
 # **Conclusion:**
-Through this ICP we learned to create nodes in Node-Red. We must have knowledge of JavaScript and HTML for the same. Connecting Arduino with Node-Red is simple and requires the installation of Arduino node. Writing functions for Arduino in JavaScript is difficult compared to writing a code in IDE.
+Through this ICP we learned to create nodes in Node-Red. We must have knowledge of JavaScript and HTML for the same. Connecting Arduino with Node-Red is simple and requires the installation of Arduino node. Writing functions for Arduino in JavaScript is difficult compared to writing a code in IDE. Overall, we learned methods to add more functionality to Node-Red.
 
 # **Github Links:**
 1. [Prerana](https://github.com/preranasam/IoT/wiki/ICP_7_Lesson_7)
