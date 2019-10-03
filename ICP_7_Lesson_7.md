@@ -57,12 +57,10 @@ Our approach was to execute each objective step by step. We first learned to cre
 
 # **Parameters:**
 The parameters are as per the flow diagram and video.
-1. Code_LED_Toggle
 
-2. Code Traffic Light Controller
+![Code_LED_Toggle](https://i.ibb.co/vjvB5Pt/led-toggle-code.png)
+
 ![TLC1](https://i.ibb.co/pLKDXRP/Traffic-controller-code.png)
-
-
 
 # **Video:**
 1. [Creating-Lower-case-node](https://youtu.be/_fooCJ8EZIE)
