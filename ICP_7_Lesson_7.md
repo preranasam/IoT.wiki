@@ -56,6 +56,12 @@ Our approach was to execute each objective step by step. We first learned to cre
 ![TLC](https://i.ibb.co/WGP01X3/traffic-light-controller.png)
 
 # **Parameters:**
+The parameters are as per the flow diagram and video.
+1. Code_LED_Toggle
+
+2. Code Traffic Light Controller
+
+
 
 # **Video:**
 1. [Creating-Lower-case-node](https://youtu.be/_fooCJ8EZIE)
@@ -65,9 +71,8 @@ Our approach was to execute each objective step by step. We first learned to cre
    [LED_Toggle_Arduino_with_Node-red](https://www.youtube.com/watch?v=mXyMoVgfBkE)
  
    [LED_blinking_Node-Red](https://www.youtube.com/watch?v=cYQDY1XZgtU)
-4. 
+4. [Traffic_Light_Controller_using_Node_Red](https://www.youtube.com/watch?v=xnFhRbX-myo)
    
-
 # **Evaluation and Discussion:**
 Creating modules in JavaScript, writing an HTML code, and compiling it was a little difficult at the beginning. For me, the "Install" command was not working to create a custom node. So, I have used the "Link" command. "Install" command worked for the other 2 teammates. Also, the Arduino sometimes takes time to connect through serial port to Arduino.
 
