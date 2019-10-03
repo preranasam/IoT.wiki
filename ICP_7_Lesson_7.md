@@ -60,6 +60,7 @@ The parameters are as per the flow diagram and video.
 1. Code_LED_Toggle
 
 2. Code Traffic Light Controller
+![TLC1](https://i.ibb.co/pLKDXRP/Traffic-controller-code.png)
 
 
 
