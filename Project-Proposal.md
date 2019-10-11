@@ -1,5 +1,10 @@
 # **Title: Smart Trash Detector and Trash Level Detector System**
 
+# Team Members
+1. Prerana Samant
+2. Zeal Patel
+3. Ashish Pant
+
 # Introduction
 Waste management is critical to maintain proper hygiene in our surrounding. Recycling is important to prevent the elements like plastic from deteriorating the environment. Waste if sorted into proper categories like 1. organic waste 2. Recyclable waste then it is easy to recycle the materials and dispose of the organic waste to generate compost. This project will have two aspects. The first feature will distinguish between the type of garbage after scanning the object and the second feature will detect when the garbage bin is full and send an indication to the centralized garbage management system. 
 
