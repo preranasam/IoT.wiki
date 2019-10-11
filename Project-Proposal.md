@@ -1,21 +1,30 @@
-# **Title: Smart Thrash Detector and Thrash Level Detector System**
+# **Title: Smart Trash Detector and Trash Level Detector System**
 
 # Introduction
 Waste management is critical to maintain proper hygiene in our surrounding. Recycling is important to prevent the elements like plastic from deteriorating the environment. Waste if sorted into proper categories like 1. organic waste 2. Recyclable waste then it is easy to recycle the materials and dispose of the organic waste to generate compost. This project will have two aspects. The first feature will distinguish between the type of garbage after scanning the object and the second feature will detect when the garbage bin is full and send an indication to the centralized garbage management system. 
 
 # Motivation
-We got this motivation after observing in the college cafeteria that the students throw thrash into bins without looking at the category. They throw all the waste items into a single bin. This is cumbersome for the garbage management system to sort the items after collecting the thrash. Hence, a smart system will help people to dispose of the waste into proper bins.    
+We got this motivation after observing in the college cafeteria that the students throw trash into bins without looking at the appropriate category. They throw all the waste items into a single bin. This is cumbersome for the garbage management system to sort the items after collecting the trash. Hence, a smart system will help people to dispose of the waste into proper bins. This will lead to proper recycling of waste and organic waste can be processed to create biofuels and compost.  
 
 # Goals and Objective
+Our goal is to implement a smart trash detector to make the garbage management system more effective. Our object is to build a basic model first which will sort the trash into just two categories. Based on the type of trash it will detect it's type and indicate the smart bin which lid to open for discarding the item. The second objective is to detect if the bin is full and indicate the management system with a notification indicating the need to empty the bin.
 
 # Features
+1. Garbage type detection- organic waste or recyclable
+2. Android app- Use the camera of mobile phone to click the image of the trash item
+3. Machine-learning models to detect the type of trash
+4. Wireless connectivity of Android mobile with Arduino
+5. Ultrasonic sensor- Detect if the garbage bin is full
+6. Notification-Give alert e-mail to the garbage management system for emptying the bin.
+  
 
 # Block Diagram
 
 # Implementation
+We will be developing an Android app which will have access to a phone camera. Camera will click an image of the trash item and it will compare with the model data to distinguish into either organic waste or recyclable category. Then it will indicate the Arduino of the type and Arduino will turn on the respective motor to activate the lid of the garbage bin. We will also be using an ultrasonic sensor to detect if the garbage bin is full. When 
 
 # Application
-This system can be further improved to add more data samples to detect the type of trash. It can also be extended to have more defined categories. It can be used at any public places like colleges, movie theatres, bus/railway stations, etc.   
+This system can be used at any public places like colleges, movie theatres, bus/railway stations, etc. It can be further improved to add more data samples to detect the type of trash. It can also be extended to have more defined categories. 
 
 # Conclusion
 
