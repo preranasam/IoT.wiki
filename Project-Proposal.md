@@ -29,7 +29,8 @@ Our goal is to implement a smart trash detector to make the garbage management s
 This system can be used at any public places like colleges, movie theatres, bus/railway stations, etc. It can be further improved to add more data samples to detect the type of trash. It can also be extended to have more defined categories. 
 
 # References
-1. https ://www.hackster.io/mohd-shahid/smart-dustbin-using-arduino-c0bb7a
-2. https://www.instructables.com/id/Smart-Garbage-Monitoring-System-Using-Internet-of-/
+1. [Smart_Dustbin](https ://www.hackster.io/mohd-shahid/smart-dustbin-using-arduino-c0bb7a)
+2. [Smart Garbage monitoring system](https://www.instructables.com/id/Smart-Garbage-Monitoring-System-Using-Internet-of-/)
+3. We will be using all the learnings from the Module 1 ICPs for the implementation of the project.
 
 
