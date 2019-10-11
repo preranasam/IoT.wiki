@@ -20,6 +20,9 @@ Our goal is to implement a smart trash detector to make the garbage management s
 # Block Diagram
 ![f1](https://i.ibb.co/KGH0wjF/Feature-1.jpg)
 
+
+![f2](https://i.ibb.co/0nhCPQr/feature2.png)
+
 # Implementation Plan
 1. We will be developing an Android app which will have access to a phone camera. Camera will click an image of the trash item and it will compare with the model data to distinguish into either organic waste or recyclable category. 
 2. The Android app will be developed using MIT app inventor 2. Once the category is figured out by the app, it will indicate the Arduino of the type of trash using Bluetooth or WiFi connection. 
