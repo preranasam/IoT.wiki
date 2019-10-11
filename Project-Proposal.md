@@ -18,6 +18,7 @@ Our goal is to implement a smart trash detector to make the garbage management s
 6. Notification-Give alert e-mail to the garbage management system for emptying the bin.
 
 # Block Diagram
+![f1](https://i.ibb.co/KGH0wjF/Feature-1.jpg)
 
 # Implementation Plan
 1. We will be developing an Android app which will have access to a phone camera. Camera will click an image of the trash item and it will compare with the model data to distinguish into either organic waste or recyclable category. 
@@ -26,11 +27,11 @@ Our goal is to implement a smart trash detector to make the garbage management s
 4. We will also be using an ultrasonic sensor to detect if the garbage bin is full. When the garbage is full, it will indicate the Arduino through and Arduino will communicate with Node-Red to send an alert E-mail to the garbage management system.   
 
 # Application
-This system can be used at any public places like colleges, movie theatres, bus/railway stations, etc. It can be further improved to add more data samples to detect the type of trash. It can also be extended to have more defined categories. 
+This system can be used at any public places like colleges, movie theater, bus/railway stations, etc. It can be further improved to add more data samples to detect the type of trash. It can also be extended to have more defined categories. 
 
 # References
 1. [Smart_Dustbin](https://www.hackster.io/mohd-shahid/smart-dustbin-using-arduino-c0bb7a)
 2. [SmartGarbageMonitoringSystem](https://www.instructables.com/id/Smart-Garbage-Monitoring-System-Using-Internet-of-/)
-3. We will be using all the learnings from the Module 1 ICPs for the implementation of the project.
+3. We will be using all the learning from the Module 1 ICPs for the implementation of the project.
 
 
