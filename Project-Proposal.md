@@ -16,12 +16,14 @@ Our goal is to implement a smart trash detector to make the garbage management s
 4. Wireless connectivity of Android mobile with Arduino
 5. Ultrasonic sensor- Detect if the garbage bin is full
 6. Notification-Give alert e-mail to the garbage management system for emptying the bin.
-  
 
 # Block Diagram
 
-# Implementation
-We will be developing an Android app which will have access to a phone camera. Camera will click an image of the trash item and it will compare with the model data to distinguish into either organic waste or recyclable category. Then it will indicate the Arduino of the type and Arduino will turn on the respective motor to activate the lid of the garbage bin. We will also be using an ultrasonic sensor to detect if the garbage bin is full. When 
+# Implementation Plan
+1. We will be developing an Android app which will have access to a phone camera. Camera will click an image of the trash item and it will compare with the model data to distinguish into either organic waste or recyclable category. 
+2. The Android app will be developed using MIT app inventor 2. Once the category is figured out by the app, it will indicate the Arduino of the type of trash using Bluetooth connection. 
+3. Arduino will turn on the respective motor depending upon the input from the Arduino app. The motors will open the lid of the respective garbage bin. For. eg. if the item detected by app is plastic bottle then it will open the recyclable bin out of the two bins. 
+4. We will also be using an ultrasonic sensor to detect if the garbage bin is full. When the garbage is full, it will indicate the Arduino  
 
 # Application
 This system can be used at any public places like colleges, movie theatres, bus/railway stations, etc. It can be further improved to add more data samples to detect the type of trash. It can also be extended to have more defined categories. 
