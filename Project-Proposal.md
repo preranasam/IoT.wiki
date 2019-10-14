@@ -42,4 +42,5 @@ This system can be used at any public places like colleges, movie theater, bus/r
 2. [SmartGarbageMonitoringSystem](https://www.instructables.com/id/Smart-Garbage-Monitoring-System-Using-Internet-of-/)
 3. We will be using all the learning from the Module 1 ICPs for the implementation of the project.
 
-
+# Video
+[Presentation](https://youtu.be/lrC2zOfu82k)
