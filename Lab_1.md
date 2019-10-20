@@ -16,9 +16,23 @@ Design an Android app using MIT app inventor 2. Read all the sensor data in it a
 Our approach was to modify the ICP3 integrated code to add a pulse sensor in it. Add the conditions for normal operating range and display alert messages on LCD. We initially thought of using the Nodemcu with Adafruit IO but it had a lot of connection challenges and we implemented the lab with Arduino Uno.
  
 # Work Flow
-1. We first assembled all the sensors on the bread board and connected it with Arduino. 
+1. We first assembled all the sensors on the breadboard and connected it with Arduino. 
 2. Then we connected the WiFi module and checked if it is working as expected.
 3. We then modified the ICP3 integrated code, to add pulse sensor code in it and limits to detect the alert conditions. we added LEDs only to 4 sensors due to limitation of IOs on the Arduino Board.
+Following Pins were used for the inputs/outputs:
+a. Temperature Sensor --> D7  
+b. Light Sensor --> A1
+c. UV Sensor--> A0
+d. Dust Sensor --> D8
+e. Barometer --> SDA & SCL
+f. Temperature sensor Green LED--> D2
+g. Temperature sensor Red LED--> D3
+h. Pressure sensor Green LED--> D6
+i. Pressure sensor Red LED--> D11
+j. Light sensor Green LED--> D4
+k. Light sensor Green LED--> D5
+l. Pulse sensor Green LED--> D13
+m. Pulse sensor Red LED--> D12
 4. We ensured everything is working with the ThingSpeak cloud.
 5. Next task was to design the dashboard. We searched for different alternatives like freeboard.io, Adafruit IO, Bluemix, etc. But Adafruit IO had better visualization. So we selected the Adafruit IO. 
 6. But, the Adfaruit IO is not compatible with Arduino Uno and we were planning to use the NodeMCU. Somehow, the NodeMCU had multiple library mismatch errors and has only one analog input. Hence, we finalized to use Arduino Uno + ESP8266 + ThingSpeak + Adafruit IO + Python Script.
@@ -29,8 +43,16 @@ Our approach was to modify the ICP3 integrated code to add a pulse sensor in it.
 # Circuit Diagram
 
 # Dashboard
+
 # Video
+
 # Parameters
+1. 
 # Evaluation and Discussion
+1. We faced a lot of issues to upload data on the dashboard. Since, Adafruit IO is not compatible with Arduino Uno, we explored the Freeboard IO dashboard. But, the professor suggested using Adafruit IO since it is also used in the industries.
+2. With the help of the professor's hint, we decided to write a script to upload ThingSpeak data to Adafruit IO. Initially, we were struggling to convert the JSON data from ThingSpeak to Python data in order to push to the Adafruit IO. Finally, we could upload the data on Adafruit IO.
+
 # Conclusion
+This was a challenging and a great learning experience to write a script in Python. We learned to read data from ThingSpeak and convert the JSON format provided by reading the URL into Python format and uploading the appropriate field data to the Adafruit feed keys. Exploring the Adafruit IO dashboard was interesting.
+
 # Github Links
