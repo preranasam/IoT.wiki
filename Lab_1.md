@@ -1,8 +1,34 @@
 # Introduction
+This lab assignment was the integration of the first 4 ICPs. We had to implement a weather station and pulse monitoring system using Arduino, MIT app inventor-2 and Adafruit dashboard. Each sensor must have a normal operating range and alerts when the values go out of range. 
+
 # Objective
+The objective of the lab was to interface the following sensors with Arduino. Read data from them and display it on LCD. Push the sensor data on the Adafruit IO dashboard using the ESP8266 WiFi module. Use alert LEDs to indicate when the values go out of range and also send alert text on the LCD.
+1. Temperature and Humidity sensor
+2. Barometer
+3. UV Sensor
+4. Dust Sensor
+5. Light Sensor 
+6. Pulse Sensor
+
+Design an Android app using MIT app inventor 2. Read all the sensor data in it and send alert notifications when value is out of the normal operating range.
+
 # Approaches/Methods
+Our approach was to modify the ICP3 integrated code to add a pulse sensor in it. Add the conditions for normal operating range and display alert messages on LCD. We initially thought of using the Nodemcu with Adafruit IO but it had a lot of connection challenges and we implemented the lab with Arduino Uno.
+ 
 # Work Flow
+1. We first assembled all the sensors on the bread board and connected it with Arduino. 
+2. Then we connected the WiFi module and checked if it is working as expected.
+3. We then modified the ICP3 integrated code, to add pulse sensor code in it and limits to detect the alert conditions. we added LEDs only to 4 sensors due to limitation of IOs on the Arduino Board.
+4. We ensured everything is working with the ThingSpeak cloud.
+5. Next task was to design the dashboard. We searched for different alternatives like freeboard.io, Adafruit IO, Bluemix, etc. But Adafruit IO had better visualization. So we selected the Adafruit IO. 
+6. But, the Adfaruit IO is not compatible with Arduino Uno and we were planning to use the NodeMCU. Somehow, the NodeMCU had multiple library mismatch errors and has only one analog input. Hence, we finalized to use Arduino Uno + ESP8266 + ThingSpeak + Adafruit IO + Python Script.
+7. We wrote a Python script to read URL from ThingSpeak and convert it into python data and upload the field data to the respective Adafruit key.
+ 
+# Block Diagram
+
 # Circuit Diagram
+
+# Dashboard
 # Video
 # Parameters
 # Evaluation and Discussion
