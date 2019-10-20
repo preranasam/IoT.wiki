@@ -20,19 +20,19 @@ Our approach was to modify the ICP3 integrated code to add a pulse sensor in it.
 2. Then we connected the WiFi module and checked if it is working as expected.
 3. We then modified the ICP3 integrated code, to add pulse sensor code in it and limits to detect the alert conditions. we added LEDs only to 4 sensors due to limitation of IOs on the Arduino Board.
 Following Pins were used for the inputs/outputs:
-a. Temperature Sensor --> D7  
-b. Light Sensor --> A1
-c. UV Sensor--> A0
-d. Dust Sensor --> D8
-e. Barometer --> SDA & SCL
-f. Temperature sensor Green LED--> D2
-g. Temperature sensor Red LED--> D3
-h. Pressure sensor Green LED--> D6
-i. Pressure sensor Red LED--> D11
-j. Light sensor Green LED--> D4
-k. Light sensor Green LED--> D5
-l. Pulse sensor Green LED--> D13
-m. Pulse sensor Red LED--> D12
+* Temperature Sensor --> D7  
+* Light Sensor --> A1
+* UV Sensor--> A0
+* Dust Sensor --> D8
+* Barometer --> SDA & SCL
+* Temperature sensor Green LED--> D2
+* Temperature sensor Red LED--> D3
+* Pressure sensor Green LED--> D6
+* Pressure sensor Red LED--> D11
+* Light sensor Green LED--> D4
+* Light sensor Green LED--> D5
+* Pulse sensor Green LED--> D13
+* Pulse sensor Red LED--> D12
 4. We ensured everything is working with the ThingSpeak cloud.
 5. Next task was to design the dashboard. We searched for different alternatives like freeboard.io, Adafruit IO, Bluemix, etc. But Adafruit IO had better visualization. So we selected the Adafruit IO. 
 6. But, the Adfaruit IO is not compatible with Arduino Uno and we were planning to use the NodeMCU. Somehow, the NodeMCU had multiple library mismatch errors and has only one analog input. Hence, we finalized to use Arduino Uno + ESP8266 + ThingSpeak + Adafruit IO + Python Script.
