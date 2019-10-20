@@ -19,20 +19,7 @@ Our approach was to modify the ICP3 integrated code to add a pulse sensor in it.
 1. We first assembled all the sensors on the breadboard and connected it with Arduino. 
 2. Then we connected the WiFi module and checked if it is working as expected.
 3. We then modified the ICP3 integrated code, to add pulse sensor code in it and limits to detect the alert conditions. we added LEDs only to 4 sensors due to limitation of IOs on the Arduino Board.
-Following Pins were used for the inputs/outputs:
-* Temperature Sensor --> D7  
-* Light Sensor --> A1
-* UV Sensor--> A0
-* Dust Sensor --> D8
-* Barometer --> SDA & SCL
-* Temperature sensor Green LED--> D2
-* Temperature sensor Red LED--> D3
-* Pressure sensor Green LED--> D6
-* Pressure sensor Red LED--> D11
-* Light sensor Green LED--> D4
-* Light sensor Green LED--> D5
-* Pulse sensor Green LED--> D13
-* Pulse sensor Red LED--> D12
+
 4. We ensured everything is working with the ThingSpeak cloud.
 5. Next task was to design the dashboard. We searched for different alternatives like freeboard.io, Adafruit IO, Bluemix, etc. But Adafruit IO had better visualization. So we selected the Adafruit IO. 
 6. But, the Adfaruit IO is not compatible with Arduino Uno and we were planning to use the NodeMCU. Somehow, the NodeMCU had multiple library mismatch errors and has only one analog input. Hence, we finalized to use Arduino Uno + ESP8266 + ThingSpeak + Adafruit IO + Python Script.
@@ -47,7 +34,26 @@ Following Pins were used for the inputs/outputs:
 # Video
 
 # Parameters
-1. 
+1. Following Pins were used for the inputs/outputs:
+* Temperature Sensor --> D7  
+* Light Sensor --> A1
+* UV Sensor--> A0
+* Dust Sensor --> D8
+* Barometer --> SDA & SCL
+* Temperature sensor Green LED--> D2
+* Temperature sensor Red LED--> D3
+* Pressure sensor Green LED--> D6
+* Pressure sensor Red LED--> D11
+* Light sensor Green LED--> D4
+* Light sensor Green LED--> D5
+* Pulse sensor Green LED--> D13
+* Pulse sensor Red LED--> D12
+2. Limits Normal range. These ranges were selected as per the sensor calibrations and to intentionally generate alert condition for temperature sensor.
+* 25<= Temp < 30
+* 40<= Light < 200
+* 90000 < Pressure <= 109000
+* 200 < Pulse < 60
+
 # Evaluation and Discussion
 1. We faced a lot of issues to upload data on the dashboard. Since, Adafruit IO is not compatible with Arduino Uno, we explored the Freeboard IO dashboard. But, the professor suggested using Adafruit IO since it is also used in the industries.
 2. With the help of the professor's hint, we decided to write a script to upload ThingSpeak data to Adafruit IO. Initially, we were struggling to convert the JSON data from ThingSpeak to Python data in order to push to the Adafruit IO. Finally, we could upload the data on Adafruit IO.
