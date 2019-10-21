@@ -23,15 +23,18 @@ Our approach was to modify the ICP3 integrated code to add a pulse sensor in it.
 4. We ensured everything is working with the ThingSpeak cloud.
 5. Next task was to design the dashboard. We searched for different alternatives like freeboard.io, Adafruit IO, Bluemix, etc. But Adafruit IO had better visualization. So we selected the Adafruit IO. 
 6. But, the Adfaruit IO is not compatible with Arduino Uno and we were planning to use the NodeMCU. Somehow, the NodeMCU had multiple library mismatch errors and has only one analog input. Hence, we finalized to use Arduino Uno + ESP8266 + ThingSpeak + Adafruit IO + Python Script.
-7. We wrote a Python script to read URL from ThingSpeak and convert it into python data and upload the field data to the respective Adafruit key.
+7. We wrote a Python script to read URL from ThingSpeak. This data was obtained from the URL provided in the ThingSpeak profile in the JSON format. This JSON format was converted into python data using the JSON library and the Python data for specific field was uploaded to the respective Adafruit key.
  
 # Block Diagram
+![blkdia](https://i.ibb.co/W3MGbRC/Block-diagram-lab.png)
 
 # Circuit Diagram
-
+![circuit](https://i.ibb.co/qkkPxdm/circuitdiag-lab1.png)
 # Dashboard
+![AdafruitIO](https://i.ibb.co/q1qVSK1/adafruit-dashboard.png)
 
 # Video
+[Weather_Station_and_Pulse_Monitoring_System](https://youtu.be/Waa-o0QrFEQ)
 
 # Parameters
 1. Following Pins were used for the inputs/outputs:
@@ -56,9 +59,12 @@ Our approach was to modify the ICP3 integrated code to add a pulse sensor in it.
 
 # Evaluation and Discussion
 1. We faced a lot of issues to upload data on the dashboard. Since, Adafruit IO is not compatible with Arduino Uno, we explored the Freeboard IO dashboard. But, the professor suggested using Adafruit IO since it is also used in the industries.
-2. With the help of the professor's hint, we decided to write a script to upload ThingSpeak data to Adafruit IO. Initially, we were struggling to convert the JSON data from ThingSpeak to Python data in order to push to the Adafruit IO. Finally, we could upload the data on Adafruit IO.
+2. With the help of the professor's hint, we decided to write a script to upload ThingSpeak data to Adafruit IO. We had to start from scratch by installing Python, the PIP library and Adafruit-IO library for Python. Initially, we were struggling to convert the JSON data from ThingSpeak to Python data in order to push to the Adafruit IO. Finally, we could upload the data on Adafruit IO.
 
 # Conclusion
 This was a challenging and a great learning experience to write a script in Python. We learned to read data from ThingSpeak and convert the JSON format provided by reading the URL into Python format and uploading the appropriate field data to the Adafruit feed keys. Exploring the Adafruit IO dashboard was interesting.
 
 # Github Links
+1. [Prerana](https://github.com/preranasam/IoT/wiki/Lab_1)
+2. [Zeal](https://github.com/zealpatel1990/iot_fall_2019/wiki)
+3. [Ashish](https://github.com/akkipant/IoT-Fall-2019/wiki)
