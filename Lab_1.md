@@ -19,7 +19,6 @@ Our approach was to modify the ICP3 integrated code to add a pulse sensor in it.
 1. We first assembled all the sensors on the breadboard and connected it with Arduino. 
 2. Then we connected the WiFi module and checked if it is working as expected.
 3. We then modified the ICP3 integrated code, to add pulse sensor code in it and limits to detect the alert conditions. we added LEDs only to 4 sensors due to limitation of IOs on the Arduino Board.
-
 4. We ensured everything is working with the ThingSpeak cloud.
 5. Next task was to design the dashboard. We searched for different alternatives like freeboard.io, Adafruit IO, Bluemix, etc. But Adafruit IO had better visualization. So we selected the Adafruit IO. 
 6. But, the Adfaruit IO is not compatible with Arduino Uno and we were planning to use the NodeMCU. Somehow, the NodeMCU had multiple library mismatch errors and has only one analog input. Hence, we finalized to use Arduino Uno + ESP8266 + ThingSpeak + Adafruit IO + Python Script.
@@ -30,8 +29,13 @@ Our approach was to modify the ICP3 integrated code to add a pulse sensor in it.
 
 # Circuit Diagram
 ![circuit](https://i.ibb.co/qkkPxdm/circuitdiag-lab1.png)
+
 # Dashboard
 ![AdafruitIO](https://i.ibb.co/q1qVSK1/adafruit-dashboard.png)
+# Dashboard Link
+[AdafruitIO](https://io.adafruit.com/preranasam/dashboards/weather-station-team3)
+# Android Application
+![app](https://i.ibb.co/2P4mQVk/app-display.png)
 
 # Video
 [Weather_Station_and_Pulse_Monitoring_System](https://youtu.be/Waa-o0QrFEQ)
