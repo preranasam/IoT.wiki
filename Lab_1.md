@@ -31,7 +31,7 @@ Our approach was to modify the ICP3 integrated code to add a pulse sensor in it.
 ![circuit](https://i.ibb.co/qkkPxdm/circuitdiag-lab1.png)
 
 # Dashboard
-![AdafruitIO](https://i.ibb.co/q1qVSK1/adafruit-dashboard.png)
+![AdafruitIO](https://i.ibb.co/p3cc06Y/adafruit-dashboard.png)
 # Dashboard Link
 [AdafruitIO](https://io.adafruit.com/preranasam/dashboards/weather-station-team3)
 # Android Application
