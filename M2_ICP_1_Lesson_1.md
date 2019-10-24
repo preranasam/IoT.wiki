@@ -1,4 +1,5 @@
-# Introduction
+# Introduction:
+This ICP was introduction to machine learning applications using OpenCV and Python.
 
 # Objectives:
 
