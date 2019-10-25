@@ -42,7 +42,7 @@ The tools used are
 [ObjectDetection](https://youtu.be/B-TtkWhoVNc)
 
 # Evaluation and Discussion:
-Writing script from scratch was not feasible  
+Writing script from scratch was not feasible. Initially, we were facing issues with OpenCV as there were two versions of Python. Later, we uninstalled one and kept only 2.7 version of Python.  
 
 # Conclusion:
 Through this ICP part 1, we learned how to install Rapbian, setup raspberry Pi and use OpenCV with Python on it for object detection and classification.
