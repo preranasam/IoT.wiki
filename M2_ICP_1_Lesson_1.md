@@ -29,7 +29,7 @@ Then write a script to detect and classify the object.
 
 2. Output 2 
 
-https://i.ibb.co/S3fpfDP/output2.png
+![op2](https://i.ibb.co/S3fpfDP/output2.png)
 
 # Parameters:
 The tools used are
