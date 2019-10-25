@@ -6,6 +6,7 @@ Our objective of ICP is to use OpenCV for object detection and classification on
 
 # Approaches/Methods:
 Our approach was to first install the OS on raspberry Pi and Configure it to use WiFi. Install Python 2.7 and OpenCV in it.
+Then write a script to detect and classify the object.
 
 # Workflow:
 1. The first step was to install Python 2.7 and the Pip package manager for Python. For Pip, Download "get-pip.py" script and open command prompt from the folder where this file is placed. 
@@ -44,9 +45,10 @@ The tools used are
 Writing script from scratch was not feasible  
 
 # Conclusion:
-Through this ICP part 1 we learned how to install Rapbian, setup raspberry Pi and use OpenCV with Python on it for object detection and classification.
+Through this ICP part 1, we learned how to install Rapbian, setup raspberry Pi and use OpenCV with Python on it for object detection and classification.
 
 # **Github Links:**
 1. [Prerana](https://github.com/preranasam/IoT/wiki/M2_ICP_1_Lesson_1)
 2. [Zeal](https://github.com/zealpatel1990/iot_fall_2019/wiki)
 3. [Ashish](https://github.com/akkipant/IoT-Fall-2019/wiki)
+4. [Lee](https://github.com/sflcoder/IoT/wiki)
