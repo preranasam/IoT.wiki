@@ -29,7 +29,8 @@ Later, we did integration testing of both to successfully implement the Tweet Bo
 # Parameters:
 
 # Video:
-
+1. [Tweet_Text](https://youtu.be/uvPhNpaqPL4)
+2. 
 # Evaluation and Discussion:
 Creating a TCP/UDP server on Arduino UNO was difficult at the beginning as we were not able to use the receive TCP/UDP commands. Arduino UNO does not support the Client.h library. So we implemented listening to the WiFi serial port for receiving data. We just created a TCP/UDP client. Sometimes we get garbage data on UART. Initially storing the response from the server was challenging but we figured out the way and used WiFiread() functioned. Removed the response characters "+IPD,len," and used Trim() function to remove spaces.  
 
