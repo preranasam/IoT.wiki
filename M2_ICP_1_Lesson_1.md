@@ -26,8 +26,10 @@ Then, we proceeded with the audio classification part. Audio classification was 
 ## Audio Classification:
 1. We used google colab for developing Python code.
 2. Import pytorch library.
-3. We Converted the .wav files into .png files in order to get their spectrograms. We saved the spectrograms of 10 different classes in 10 different.
-4. We saved the spectrograms of 
+3. We Converted the .wav files into .png files in order to get their spectrograms. We saved the spectrograms of 10 different classes in 10 different folders. 
+4. We used torch data loader to load images and create datasets. 
+5. We trained our models on the datasets by calculating loss and doing Back-Propagation. 
+6. We tested our output using validation dataset.
 
 # Output:
 1. Output 1 
@@ -44,15 +46,18 @@ The tools used are
 2. Python and pip
 3. OpenCV
 4. Camera
+5. Pytorch
 
 # Video:
-[ObjectDetection](https://youtu.be/B-TtkWhoVNc)
+1. [ObjectDetection](https://youtu.be/B-TtkWhoVNc)
+2. 
 
 # Evaluation and Discussion:
 Writing script from scratch was not feasible. Initially, we were facing issues with OpenCV as there were two versions of Python. Later, we uninstalled one and kept only 2.7 version of Python.  
+We were struggling with the validation percentage when the classes were increased to 10. We got 98% accuracy with only 2 classes.
 
 # Conclusion:
-Through this ICP part 1, we learned how to install Rapbian, setup raspberry Pi and use OpenCV with Python on it for object detection and classification.
+Through this ICP part 1, we learned how to install Rapbian, setup raspberry Pi and use OpenCV with Python on it for object detection. We learned audio classification using deep learning.
 
 # **Github Links:**
 1. [Prerana](https://github.com/preranasam/IoT/wiki/M2_ICP_1_Lesson_1)
