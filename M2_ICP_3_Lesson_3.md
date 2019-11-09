@@ -20,7 +20,7 @@ Later, we did integration testing of both to successfully implement the Tweet Bo
 4. For indicating when to transmit the text to Raspberry Pi, we have added a tactile switch. When we press the switch, the text will be transmitted to Raspberry Pi.
 5. If the switch is not pressed, the Arduino will listen if any message that is sent by Raspberry Pi. 
 6. We have added a LED to indicate if the message was successfully tweeted by Raspberry Pi. String operations on the response received from Raspberry Pi was not getting executed, hence we tested the LED indication part using external TCP server.
-7. On Raspberry Pi's side, we wrote a Python script to transmit and receive the text to Arduino and also to post the tweet on twitter. When text received from Arduino consists of "Img", the image captured on Raspberry Pi camera is sent as a Tweet.
+7. On Raspberry Pi's side, we wrote a Python script to transmit and receive the text to Arduino and to post the tweet on twitter. When text received from Arduino consists of "Img", the image captured on Raspberry Pi camera is sent as a Tweet.
 8. We installed the "tweepy" library for python to interact with Twitter. The consumer, access token and secret keys were provided in the script.
 9. A TCP socket was created to send and receive data. Port "5005" was created for TCP. Script and detailed code is in the code repository. 
 
