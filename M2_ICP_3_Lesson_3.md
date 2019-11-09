@@ -4,7 +4,7 @@ Here, the main task was to communicate Arduino and Raspberry Pi with each other 
 
 # Objectives:
 1. Setup WiFi communication between Arduino and Raspberry Pi
-2. Send Tweet from Arduino to Raspberry Pi (using TCP or UDP).
+2. Send Tweet from Arduino to Raspberry Pi using TCP.
 3. Raspberry Pi must post the Tweet from Arduino on Twitter. It must also click an image through camera and post on Twitter.
 4. Arduino must receive text from Raspberry Pi after successful upload on Twitter and glow a LED.
 
@@ -14,28 +14,38 @@ Simultaneously, other team members worked on Raspberry Pi Python Script to send 
 Later, we did integration testing of both to successfully implement the Tweet Bot.
 
 # Workflow:
-1. We started with the Arduino sketch to connect Arduino UNO to ESP8266 on WiFi. We wrote a function to send data using UDP (TCP and UDP commands are almost the same). We used AT commands to transmit data on UDP.
-2. We tested the transmission using an external server. 
+1. We started with the Arduino sketch to connect Arduino UNO to ESP8266 on WiFi. We wrote a function to send data using TCP (TCP and UDP commands are almost the same). We used AT commands to transmit data on TCP.
+2. We tested the transmission using an external TCP server. 
 3. We then wrote a function to receive the text sent by Raspberry Pi. We kept receiving text as a default mode in Arduino. 
 4. For indicating when to transmit the text to Raspberry Pi, we have added a tactile switch. When we press the switch, the text will be transmitted to Raspberry Pi. If the switch is not pressed, it will receive the text.
-5. If the switch is not pressed, the Arduino will listen if any message is sent by Raspberry Pi.
+5. If the switch is not pressed, the Arduino will listen if any message is sent by Raspberry Pi. String operations on the response received from Raspberry Pi was not getting executed, hence we tested the LED indication part using external TCP server.
 6. We have added a LED to indicate if the message was successfully tweeted by Raspberry Pi.
 7. On Raspberry Pi's side, we wrote a Python script to transmit and receive the text to Arduino and also to post the tweet on twitter. The image captured on camera was also sent as a Tweet.
 8. We installed the "tweepy" library for python to interact with Twitter. The consumer, access token and secret keys were provided in the script.
-9. A UDP socket was created to send and receive data. Port "5555" was created for UDP. Script and detailed code is in the code repository. 
+9. A TCP socket was created to send and receive data. Port "5005" was created for TCP. Script and detailed code is in the code repository. 
 
 # Output:
+1. Arduino and Raspberry Pi Interface
 
+![op](https://i.ibb.co/dfF678H/output.png)
+2. Tweet on Twitter
+
+![](https://i.ibb.co/pPG8c5D/tweet-op.png)
 # Parameters:
+1. Arduino: TCP Client. Port used 5005.
+2. Raspberry Pi: TCP Server. Port used 5005.
 
 # Video:
 1. [Tweet_Text](https://youtu.be/uvPhNpaqPL4)
-2. 
+2. [Tweet_Image](https://youtu.be/8ZsWE-ACIF0)
+
 # Evaluation and Discussion:
-Creating a TCP/UDP server on Arduino UNO was difficult at the beginning as we were not able to use the receive TCP/UDP commands. Arduino UNO does not support the Client.h library. So we implemented listening to the WiFi serial port for receiving data. We just created a TCP/UDP client. Sometimes we get garbage data on UART. Initially storing the response from the server was challenging but we figured out the way and used WiFiread() functioned. Removed the response characters "+IPD,len," and used Trim() function to remove spaces.  
+Creating a TCP/UDP server on Arduino UNO was difficult at the beginning as we were not able to use the receive TCP/UDP commands. Arduino UNO does not support the Client.h library. So we implemented listening to the WiFi serial port for receiving data. We just created a TCP client. Sometimes we get garbage data on UART. Initially storing the response from the external server was challenging but we figured out the way and used WiFiread() functioned. Removed the response characters "+IPD,len," using remove() and used Trim() function to remove spaces. But these string operations were not executing when response was sent by Raspberry Pi.  
+
+![tcpser](https://i.ibb.co/GCDdpHq/response-TCP-server-app.png)
 
 # Conclusion:
-In this ICP we learned to use Arduino as TCP client. TCP server creation on Arduino UNO was difficult. We learned to send Tweets using Python script, TCP/UDP socket creation using Python and capturing image using Raspberry Pi to send image to Twitter. 
+In this ICP we learned to use Arduino as TCP client. TCP server creation on Arduino UNO was difficult. We learned to send Tweets using Python script, TCP socket creation using Python and capturing image using Raspberry Pi to send image to Twitter. 
 
 # Github Links:
 1. [Prerana](https://github.com/preranasam/IoT/wiki/M2_ICP_1_Lesson_1)
