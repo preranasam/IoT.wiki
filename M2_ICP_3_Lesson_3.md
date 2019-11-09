@@ -42,7 +42,7 @@ Later, we did integration testing of both to successfully implement the Tweet Bo
 
 # Evaluation and Discussion:
 Creating a TCP/UDP server on Arduino UNO was difficult at the beginning as we were not able to use the receive TCP/UDP commands. Arduino UNO does not support the Client.h library. So we implemented listening to the WiFi serial port for receiving data. We just created a TCP client. Sometimes we get garbage data on UART. Initially storing the response from the external server was challenging but we figured out the way and used WiFiread() functioned. Removed the response characters "+IPD,len," using remove() and used Trim() function to remove spaces. But these string operations were not executing when response was sent by Raspberry Pi.  
-* Output when Arduino interacts with external TCP server"
+* Output when Arduino interacts with external TCP server
 
 ![tcpser](https://i.ibb.co/GCDdpHq/response-TCP-server-app.png)
 
