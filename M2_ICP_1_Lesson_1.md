@@ -1,15 +1,13 @@
 # Introduction:
-This ICP was introduction to machine learning applications using OpenCV and Python with Raspberry Pi. We had to  identify objects and classify them into the mentioned category. Major task was to classify audio using “pytorch” library. OpenCV is an open-source library used for real-time image processing and computer vision. OpenCV can be used with Python for image detection. 
+This ICP was introduction to machine learning applications using OpenCV and Python with Raspberry Pi. We had to identify objects and classify them into the mentioned category.  OpenCV is an open-source library used for real-time image processing and computer vision. OpenCV can be used with Python for image detection. 
 
 # Objectives:
-Our objective of ICP is to use OpenCV for object detection and pytorch library for audio classification on Raspberry Pi. Understanding the usage of trained models with Python is the main aim of the ICP. We have used 10 classes of classification.
+Our objective of ICP is to use OpenCV for object detection on Raspberry Pi. Understanding the usage of trained models with Python is the main aim of the ICP. 
 
 # Approaches/Methods:
 Our approach was to first install the OS on raspberry Pi and Configure it to use WiFi. Install Python 2.7 and OpenCV in it. Then write a script to detect and classify the object.
-Then, we proceeded with the audio classification part. Audio classification was challenging as we had to convert it into spectrogram and applied deep learning algorithms on spectrogram images.
 
 # Workflow:
-## Image detection:
 1. The first step was to install Python 2.7 and the Pip package manager for Python. For Pip, Download "get-pip.py" script and open command prompt from the folder where this file is placed. 
 2. Run "python get-pip.py" command to install pip. 
 2. Setting the environment variable and system variable for Python and Pip is very important for the commands to run from any location in the command prompt window. This step is only when you are performing from Windows' command prompt.
@@ -22,14 +20,6 @@ Then, we proceeded with the audio classification part. Audio classification was 
 9. Later, the x, y coordinates of the bounding box of the object are computed.
 10. Save the script with extension ".py". In the terminal window, enter the directory where the script is placed. Run the script by typing "python script_name.py"
 11. The script runs continuously and the camera is activated. The output window will display the object category and the rectangular box will detect the object. 
-
-## Audio Classification:
-1. We used google colab for developing Python code.
-2. Import pytorch library.
-3. We Converted the .wav files into .png files in order to get their spectrograms. We saved the spectrograms of 10 different classes in 10 different folders. 
-4. We used torch data loader to load images and create datasets. 
-5. We trained our models on the datasets by calculating loss and doing Back-Propagation. 
-6. We tested our output using validation dataset.
 
 # Output:
 1. Output 1 
@@ -46,15 +36,12 @@ The tools used are
 2. Python and pip
 3. OpenCV
 4. Camera
-5. Pytorch
 
 # Video:
 1. [ObjectDetection](https://youtu.be/B-TtkWhoVNc)
-2. 
 
 # Evaluation and Discussion:
 Writing script from scratch was not feasible. Initially, we were facing issues with OpenCV as there were two versions of Python. Later, we uninstalled one and kept only 2.7 version of Python.  
-We were struggling with the validation percentage when the classes were increased to 10. We got 98% accuracy with only 2 classes.
 
 # Conclusion:
 Through this ICP part 1, we learned how to install Rapbian, setup raspberry Pi and use OpenCV with Python on it for object detection. We learned audio classification using deep learning.
