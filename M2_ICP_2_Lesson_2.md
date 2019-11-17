@@ -13,7 +13,7 @@ Our approach was to make our own model and train it but we were getting low accu
 1. We used google colab for developing Python code.
 2. Import pytorch library.
 3. We Converted the .wav files into .png files in order to get their spectrograms. We saved the spectrograms of 10 different classes in 10 different folders. 
-4. We used vgg19 as our model because, the model which we created was giving very poor accuracy.
+4. We used vgg19 as our model because the model which we created was giving very poor accuracy.
 5. We used torch data loader to load images and create datasets. 
 6. We trained our models on the datasets by calculating loss and doing Back-Propagation. 
 7. We tested our output using validation dataset.
@@ -37,7 +37,7 @@ Minimum accuracy achieved = 25%
 [Audio_Classification](https://www.youtube.com/watch?v=ONeNDW4SS54)
 
 # Evaluation and Discussion:
-Since, machine learning and deep learning was new area for us, most of the time was spent in learning the concepts and process to train the models. Once, that was achieved, we were struggling with the validation percentage when the classes were increased to 10. Hence, we used the vgg19 and trained the model.
+Since, machine learning and deep learning was new area for us, most of the time was spent in learning the concepts and process to train the models. Once, that was achieved, we were struggling with the validation percentage when the classes were increased to 10. Hence, we used the "vgg19" and trained the model.
 
 # Conclusion:
 In this ICP, we learned audio classification using deep learning. Audio classification was challenging as we had to convert audio into spectrogram and apply deep learning algorithms on spectrogram images. We achieved best accuracy (87%) for certain classes but 1-2 classes gave 50% accuracy.
