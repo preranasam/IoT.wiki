@@ -2,12 +2,12 @@
 In this ICP we had to record different heartbeat sounds using digital stethoscope and using machine learning to train the model to detect the type of disease based on the pattern of heartbeat. But, since this was a lengthy task, we had to first do audio classification using Python Deep Learning. Python Code must be able to classify different environmental sounds like Dog, Rooster, Rain, etc.
 
 # Objectives:
-1. Audio classification by converting .wav file (sound) to .png file (image)
-2. Training audio model with Esc10 dataset. This is sub-set of Environmental Sound Classification.
+1. Audio classification by converting .wav file (sound) to .png file (image).
+2. Training audio model with Esc10 dataset. This is sub-set of Environmental Sound Classification dataset.
 3. Achieving accuracy more than 60% to classify the sound.
 
 # Approaches/Methods:
-Our approach was to make our own model and train it but we were not getting proper accuracy. Hence, we decided to use vgg19 model and we trained it. 
+Our approach was to make our own model and train it but we were getting low accuracy. Hence, we decided to use vgg19 model and train it. 
 
 # Workflow:
 1. We used google colab for developing Python code.
@@ -17,6 +17,14 @@ Our approach was to make our own model and train it but we were not getting prop
 5. We used torch data loader to load images and create datasets. 
 6. We trained our models on the datasets by calculating loss and doing Back-Propagation. 
 7. We tested our output using validation dataset.
+
+## Algorithm
+1. Read the .wav file
+2. Load the datasets with ImageFolder
+3. Using the image datasets and the trainforms, define the dataloaders
+4. Set GPU
+5. Send Model to GPU
+6. Calculate loss
 
 # Output:
 ![Accuracy](https://i.ibb.co/6Wf8PGK/Output-M2icp2.jpg)
