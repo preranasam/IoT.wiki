@@ -1,5 +1,5 @@
 # Introduction:
-In this ICP we had to record different heartbeat sounds using digital stethoscope and using machine learning to train the model to detect the type of disease based on the pattern of heartbeat. But, since this was a lengthy task, we  was had to do audio classification using Python Deep Learning. Python Code must be able to classify different urban sounds like Dog, Rooster, Rain, etc. “pytorch” library.
+In this ICP we had to record different heartbeat sounds using digital stethoscope and using machine learning to train the model to detect the type of disease based on the pattern of heartbeat. But, since this was a lengthy task, we had to first do audio classification using Python Deep Learning. Python Code must be able to classify different environmental sounds like Dog, Rooster, Rain, etc.
 
 # Objectives:
 1. Audio classification by converting .wav file (sound) to .png file (image)
@@ -13,7 +13,7 @@ Our approach was to make our own model and train it but we were not getting prop
 1. We used google colab for developing Python code.
 2. Import pytorch library.
 3. We Converted the .wav files into .png files in order to get their spectrograms. We saved the spectrograms of 10 different classes in 10 different folders. 
-4. We have used vgg19 as our model. 
+4. We used vgg19 as our model because, the model which we created was giving very poor accuracy.
 5. We used torch data loader to load images and create datasets. 
 6. We trained our models on the datasets by calculating loss and doing Back-Propagation. 
 7. We tested our output using validation dataset.
@@ -32,24 +32,10 @@ Minimum accuracy achieved = 25%
 Since, machine learning and deep learning was new area for us, most of the time was spent in learning the concepts and process to train the models. Once, that was achieved, we were struggling with the validation percentage when the classes were increased to 10. Hence, we used the vgg19 and trained the model.
 
 # Conclusion:
-This ICP was challenging as the audio classification was difficult. We achieved best accuracy (87%) for certain classes but 1-2 classes gave 50% accuracy.
+In this ICP, we learned audio classification using deep learning. Audio classification was challenging as we had to convert audio into spectrogram and apply deep learning algorithms on spectrogram images. We achieved best accuracy (87%) for certain classes but 1-2 classes gave 50% accuracy.
 
 # Github Links:
 1. [Prerana](https://github.com/preranasam/IoT/wiki)
 2. [Zeal](https://github.com/zealpatel1990/iot_fall_2019/wiki)
 3. [Ashish](https://github.com/akkipant/IoT-Fall-2019/wiki)
 4. [Lee](https://github.com/sflcoder/IoT/wiki)
-
-
-
-and pytorch library for audio classification
-We have used 10 classes of classification.
-
-Then, we proceeded with the audio classification part. Audio classification was challenging as we had to convert it into spectrogram and applied deep learning algorithms on spectrogram images.
-
-
-
-
-
-
-We learned audio classification using deep learning.
