@@ -22,10 +22,18 @@ Our approach was to make our own model and train it but we were not getting prop
 ![Accuracy](https://i.ibb.co/6Wf8PGK/Output-M2icp2.jpg)
 
 # Parameters:
+Maximum accuracy achieved = 87%
+Minimum accuracy achieved = 25% 
 
 # Video:
+[Audio_Classification](https://www.youtube.com/watch?v=ONeNDW4SS54)
+
 # Evaluation and Discussion:
+Since, machine learning and deep learning was new area for us, most of the time was spent in learning the concepts and process to train the models. Once, that was achieved, we were struggling with the validation percentage when the classes were increased to 10. Hence, we used the vgg19 and trained the model.
+
 # Conclusion:
+This ICP was challenging as the audio classification was difficult. We achieved best accuracy (87%) for certain classes but 1-2 classes gave 50% accuracy.
+
 # Github Links:
 1. [Prerana](https://github.com/preranasam/IoT/wiki)
 2. [Zeal](https://github.com/zealpatel1990/iot_fall_2019/wiki)
@@ -39,9 +47,9 @@ We have used 10 classes of classification.
 
 Then, we proceeded with the audio classification part. Audio classification was challenging as we had to convert it into spectrogram and applied deep learning algorithms on spectrogram images.
 
-## Audio Classification:
 
 
-We were struggling with the validation percentage when the classes were increased to 10. We got 98% accuracy with only 2 classes.
+
+
 
 We learned audio classification using deep learning.
