@@ -50,7 +50,7 @@ Creating a TCP/UDP server on Arduino UNO was difficult at the beginning as we we
 In this ICP we learned to use Arduino as TCP client and Raspberry Pi as TCP server. TCP server creation on Arduino UNO was difficult. We learned to send Tweets using Python script, TCP socket creation using Python and capturing image using Raspberry Pi to send image to Twitter. 
 
 # Github Links:
-1. [Prerana](https://github.com/preranasam/IoT/wiki/M2_ICP_1_Lesson_1)
+1. [Prerana](https://github.com/preranasam/IoT/wiki/M2_ICP_3_Lesson_3)
 2. [Zeal](https://github.com/zealpatel1990/iot_fall_2019/wiki)
 3. [Ashish](https://github.com/akkipant/IoT-Fall-2019/wiki)
 4. [Lee](https://github.com/sflcoder/IoT/wiki)
