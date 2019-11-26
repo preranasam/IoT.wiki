@@ -33,6 +33,9 @@ Pin 15--> Pin 16 GPIO
 12. Mount the raspberry pi along with breadboard on chassis.
 13. Run the Python script and control the robot through the app. 
 
+# Block Diagram
+![blockdiagram](https://i.ibb.co/WvvsRw3/blockdiagram.png)
+
 # Output:
 
 # Parameters:
