@@ -11,24 +11,40 @@ This ICP was about using Robo Chassis to create a moving robot to detect obstacl
 We first proceeded ahead with the raspberry pi Python script. Then, we connected the ultrasonic sensor and the motors of the robot chassis to Raspberry Pi. Tested the motion of the chassis. We then created the .apk file for the app to move the robot forward, backward, right and left. at the end, we tested the robot chassis with the app.
 
 # Workflow:
-1. Write a Python script that will move the robot chassis based on inputs received from MIT app.
+1. Write a Python script that will move the robot chassis based on inputs received from the MIT app.
 2. It will take input from ultrasonic sensors to detect obstacles and change direction accordingly.
 3. Connect to Raspberry Pi through SSH using putty. Install paho-mqtt by "sudo pip install paho-mqtt".
 4. In the Python script, set the GPIO pins to take input from ultrasonics sensors on pin number 38 (trigger output) and 40 (Echo input).
 5. Set wheel directions pins rb= pin8; rf= pin10; lb=pin12; lf=pin16.
 6. To calculate the distance, measure the start time and stop time.
 7. Based on the distance, Raspberry Pi will decide if it is an obstacle and accordingly change the direction.
-8. 
-
-and install apk
+8. Use the MIT app (after installing the .apk file) to control the directions of Robot. When the command received is "forward" from the app, the robot will forward. Similarly, it will move according to commands right, left and reverse.
+9. Connect the ultrasonic sensor to raspberry pi.
+Trigger--> Pin 38 of GPIO
+Echo--> Pin 40 of GPIO
+VCC--> 5V
+GND--> GND
+10. Connect the Motor Drive Shield L293D with Raspberry Pi to drive the chassis motors. Connect pins as follows:
+Pin 2 --> Pin 10 GPIO
+Pin 7 --> Pin 8 GPIO
+Pin 10--> Pin 16 GPIO
+Pin 15--> Pin 16 GPIO
+11. Connect Pin 3, 6 to motor1 and Pin 14, 11 of L293D to motor2.
+12. Mount the raspberry pi along with breadboard on chassis.
+13. Run the Python script and control the robot through the app. 
 
 # Output:
 
 # Parameters:
 
 # Video:
+
 # Evaluation and Discussion:
+The MIT app was not able to connect through MQTT, hence we used the .apk file of an external app to control the robot.
+We also faced some issues with connecting the motors with Raspberry pi but after using the L293D, we successfully were able to move the chassis.
+
 # Conclusion:
+Through this ICP we learned to connect the chassis to raspberry pi with the motor driver. Controlling the robot through the app was challenging due to the limitations of the MIT app inventor.
 
 # Github Links:
 1. [Prerana](https://github.com/preranasam/IoT/wiki/M2_ICP_5_Lesson_5)
