@@ -21,22 +21,15 @@ We first proceeded ahead with the raspberry pi Python script. Then, we connected
 8. Use the Android app (after installing the .apk file) to control the directions of Robot. When the command received is "forward" from the app, the robot will forward. Similarly, it will move according to commands right, left and reverse.
 9. Raspberry Pi will also take images after every 30 secs.
 10. Connect the ultrasonic sensor to raspberry pi.
-Trigger--> Pin 38 of GPIO
-
-Echo--> Pin 40 of GPIO
-
-VCC--> 5V
-
-GND--> GND
-
+* Trigger--> Pin 38 of GPIO
+* Echo--> Pin 40 of GPIO
+* VCC--> 5V
+* GND--> GND
 11. Connect the Motor Drive Shield L293D with Raspberry Pi to drive the chassis motors. Connect pins as follows:
-Pin 2 --> Pin 10 GPIO
-
-Pin 7 --> Pin 8 GPIO
-
-Pin 10--> Pin 16 GPIO
-
-Pin 15--> Pin 16 GPIO
+* Pin 2 --> Pin 10 GPIO
+* Pin 7 --> Pin 8 GPIO
+* Pin 10--> Pin 16 GPIO
+* Pin 15--> Pin 16 GPIO
 
 12. Connect Pin 3, 6 to motor1 and Pin 14, 11 of L293D to motor2.
 13. Mount the raspberry pi along with breadboard on chassis.
