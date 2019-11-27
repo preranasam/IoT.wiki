@@ -38,18 +38,22 @@ Pin 15--> Pin 16 GPIO
 ![blockdiagram](https://i.ibb.co/WvvsRw3/blockdiagram.png)
 
 # Output:
+![robo](https://i.ibb.co/269cvTt/Robot-Chassi.jpg)
 
 # Parameters:
+Ultrasonic sensor working on 5V
+L293D-Motor Driver
+Python script
 
 # Video:
 [Automatic_Moving_Robot_with_Obstacle_detection](https://i.ibb.co/WvvsRw3/blockdiagram.png)
 
 # Evaluation and Discussion:
 The MIT app was not able to connect through MQTT, hence we used the .apk file of an external app to control the robot.
-We also faced some issues with connecting the motors with Raspberry pi but after using the L293D, we successfully were able to move the chassis.
+We also faced some issues with connecting the motors with Raspberry pi but after using the L293D, we were successfully able to move the chassis.
 
 # Conclusion:
-Through this ICP we learned to connect the chassis to raspberry pi with the motor driver. Controlling the robot through the app was challenging due to the limitations of the MIT app inventor.
+Through this ICP we learned to connect the chassis to raspberry pi with the motor driver and interface ultrasonic sensors with it. Controlling the robot through the app was challenging due to the limitations of the MIT app inventor. In this ICP we learned to interface hardware with raspberry Pi.
 
 # Github Links:
 1. [Prerana](https://github.com/preranasam/IoT/wiki/M2_ICP_5_Lesson_5)
