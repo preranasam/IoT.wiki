@@ -30,7 +30,6 @@ We first proceeded ahead with the raspberry pi Python script. Then, we connected
 * Pin 7 --> Pin 8 GPIO
 * Pin 10--> Pin 16 GPIO
 * Pin 15--> Pin 16 GPIO
-
 12. Connect Pin 3, 6 to motor1 and Pin 14, 11 of L293D to motor2.
 13. Mount the raspberry pi along with breadboard on chassis.
 14. Run the Python script and control the robot through the app. 
@@ -45,7 +44,7 @@ We first proceeded ahead with the raspberry pi Python script. Then, we connected
 As per the video and workflow
 
 # Video:
-[Automatic_Moving_Robot_with_Obstacle_detection](https://i.ibb.co/WvvsRw3/blockdiagram.png)
+[Automatic_Moving_Robot_with_Obstacle_detection](https://www.youtube.com/watch?v=J92vnh64CWs)
 
 # Evaluation and Discussion:
 The MIT app was not able to connect through MQTT, hence we used the .apk file of an external app to control the robot.
