@@ -1,5 +1,5 @@
 # Introduction:
-This ICP was about using Robot Chassis to create a moving robot and detect obstacles. We decided to use the Rasberry Pi along with ultrasonic sensors and camera to implement the obstacle detection part.
+This ICP was about using Robot Chassis to create a moving robot and detect obstacles. We decided to use the Raspberry Pi along with ultrasonic sensors and camera to implement the obstacle detection part.
 
 # Objectives:
 1. Use Robot Chassis along with raspberry Pi to create obstacle detecting robot.
@@ -8,7 +8,7 @@ This ICP was about using Robot Chassis to create a moving robot and detect obsta
 4. Click images through camera and save it local folder. Access images through the MIT app.
 
 # Approaches/Methods:
-We first proceeded ahead with the raspberry pi Python script. Then, we connected the ultrasonic sensor and the motors of the robot chassis to Raspberry Pi. Tested the motion of the chassis. We then used the .apk file for the android app to move the robot forward, backward, right and left. At the end, we implemented the image clicking part using raspberry pi.
+We first proceeded ahead with the raspberry pi Python script. Then, we connected the ultrasonic sensor and the motors of the robot chassis to Raspberry Pi. Tested the motion of the chassis. We then used the .apk file for the android app to move the robot forward, backward, right and left. In the end, we implemented the image clicking part using raspberry pi.
 
 # Workflow:
 1. Write a Python script that will move the robot chassis based on inputs received from the MIT app.
