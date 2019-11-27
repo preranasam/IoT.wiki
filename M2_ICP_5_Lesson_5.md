@@ -18,18 +18,26 @@ We first proceeded ahead with the raspberry pi Python script. Then, we connected
 5. Set the wheel directions pins rb= pin8; rf= pin10; lb=pin12; lf=pin16.
 6. To calculate the distance, measure the start time and stop time.
 7. Based on the distance, Raspberry Pi will decide if it is an obstacle and accordingly change the direction.
-8. Use the android app (after installing the .apk file) to control the directions of Robot. When the command received is "forward" from the app, the robot will forward. Similarly, it will move according to commands right, left and reverse.
+8. Use the Android app (after installing the .apk file) to control the directions of Robot. When the command received is "forward" from the app, the robot will forward. Similarly, it will move according to commands right, left and reverse.
 9. Raspberry Pi will also take images after every 30 secs.
 10. Connect the ultrasonic sensor to raspberry pi.
 Trigger--> Pin 38 of GPIO
+
 Echo--> Pin 40 of GPIO
+
 VCC--> 5V
+
 GND--> GND
+
 11. Connect the Motor Drive Shield L293D with Raspberry Pi to drive the chassis motors. Connect pins as follows:
 Pin 2 --> Pin 10 GPIO
+
 Pin 7 --> Pin 8 GPIO
+
 Pin 10--> Pin 16 GPIO
+
 Pin 15--> Pin 16 GPIO
+
 12. Connect Pin 3, 6 to motor1 and Pin 14, 11 of L293D to motor2.
 13. Mount the raspberry pi along with breadboard on chassis.
 14. Run the Python script and control the robot through the app. 
@@ -51,10 +59,10 @@ robot chassis
 
 # Evaluation and Discussion:
 The MIT app was not able to connect through MQTT, hence we used the .apk file of an external app to control the robot.
-We also faced some issues with connecting the motors with Raspberry pi but after using the L293D, we were successfully able to move the chassis.
+We also faced some issues with connecting the motors with Raspberry Pi but after using the L293D, we were successfully able to move the chassis.
 
 # Conclusion:
-Through this ICP we learned to connect the chassis to raspberry pi with the motor driver and interface ultrasonic sensors with it. Controlling the robot through the app was challenging due to the limitations of the MIT app inventor. In this ICP we learned to interface hardware with raspberry Pi.
+Through this ICP we learned to connect the chassis to raspberry pi with the motor driver and interface ultrasonic sensors with it. Controlling the robot through the app was challenging due to the limitations of the MIT app inventor. In this ICP we learned to interface hardware with Raspberry Pi.
 
 # Github Links:
 1. [Prerana](https://github.com/preranasam/IoT/wiki/M2_ICP_5_Lesson_5)
