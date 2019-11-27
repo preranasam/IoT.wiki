@@ -42,10 +42,7 @@ We first proceeded ahead with the raspberry pi Python script. Then, we connected
 ![robo](https://i.ibb.co/269cvTt/Robot-Chassi.jpg)
 
 # Parameters:
-Ultrasonic sensor working on 5V
-L293D-Motor Driver
-Python script
-robot chassis
+As per the video and workflow
 
 # Video:
 [Automatic_Moving_Robot_with_Obstacle_detection](https://i.ibb.co/WvvsRw3/blockdiagram.png)
