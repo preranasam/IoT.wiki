@@ -31,6 +31,7 @@ Our first approach was to assemble the robot arm. We referred the installation g
 7. Arduino when commands from Node MCU it moves the respective motor and sends the acknowledgment to the Node MCU. 
 
 # Block Diagram:
+![blockdiagram](https://i.ibb.co/5rStVZf/blockdiagram.png)
 
 # Output:
 [Robotic_Arm](https://youtu.be/POyIQk-PR-k )
