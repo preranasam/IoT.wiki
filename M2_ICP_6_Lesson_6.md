@@ -1,10 +1,10 @@
 # Introduction:
-This ICP was about designing a robot arm for pick-up items using Arduino and Node-red. 
+This ICP was about designing a robot arm for pick-up items using Arduino, Node MCU, and mobile web-app. 
 
 # Objectives:
 1. Assemble the robotic arm.
 2. Write an Arduino code to move the robot arm and pick-up light objects.
-3. Use Node-Red to control the directions through the MQTT protocol.
+3. Use Node MCU to control the directions through the MQTT protocol.
 
 # Approaches/Methods:
 Our first approach was to assemble the robot arm. We referred the installation guide: [Robot_arm_installtion](https://smallhammer.cc/docs/4dof/). Then we proceeded ahead with the Arduino code for the arm. We later implemented the Node-Red flow for controlling the robot arm.
@@ -24,9 +24,9 @@ Our first approach was to assemble the robot arm. We referred the installation g
 * Install Grap
 * Connect the claw
 2. Write an Arduino code to drive the robot arm. Include the servo.h file to use the servo motor functions.
-3. Declare the servo_rotate, servo_grabber, servo_height, and servo_extender functions. 
-4. Read instructions from Node-red through Software Serial and operate the appropriate rotate, grab and extend functions.
-5. 
+3. Declare the servo_rotate, servo_grabber, servo_height, and servo_extender functions. These functions represent different servo motors on the robotic arm.
+4. Use Node MCU to connect with Arduino through Software serial and communicate through MQTT with the mobile arm. Node-MCU will act as an MQTT subscriber.
+5. Design a web application to send commands to the robotic arm. As soon as the app is opened, click on the "Subscribe" button. Subscribing is mandatory to initiate the MQTT connection. slide the extender/rotate/grabber/height slide button in order to send command. Once, the button is slide, it gets locked until the acknowledgment is received from Node MCU that the given command is executed. 
 
 # Block Diagram:
 
@@ -34,9 +34,16 @@ Our first approach was to assemble the robot arm. We referred the installation g
 [Robotic_Arm](https://youtu.be/POyIQk-PR-k )
 
 # Parameters:
+Hardware/Software used:
+1. Arduino
+2. Node MCU
+3. Robotic arm
+4. HTML Mobile application
 
 
 # Evaluation and Discussion:
+1. We first tried to connect the Arduino through Bluetooth with the mobile web app but it was unable to communicate. We decided to use Node MCU as it effectively communicates through MQTT. Communication of Arduino and Node MCU through UART was challenging. It was giving several errors. But, finally, after 2 days, we could successfully establish the communication between Node MCU and Arduino. Efforts were spent both on the Arduino code and the Node MCU code. We learned the javascript and HTML for designing a web application to control the robot arm.
+2. The servo motors that we have are not strong enough to pick and place the objects. It just made the sound when provided with the rotation angle commands. Hence, we have incremented the robot arm angle by 5 degrees after every 5msecs.
 
 # Conclusion:
 
