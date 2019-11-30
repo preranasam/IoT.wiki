@@ -33,7 +33,7 @@ Our first approach was to assemble the robot arm. We referred the installation g
 # Block Diagram:
 ![blockdiagram](https://i.ibb.co/5rStVZf/blockdiagram.png)
 
-# Output:
+# Output/Video:
 [Robotic_Arm](https://youtu.be/POyIQk-PR-k )
 
 # Parameters:
@@ -43,12 +43,12 @@ Hardware/Software used:
 3. Robotic arm
 4. HTML Mobile application
 
-
 # Evaluation and Discussion:
 1. We first tried to connect the Arduino through Bluetooth with the mobile web app but it was unable to communicate. We decided to use Node MCU as it effectively communicates through MQTT. Communication of Arduino and Node MCU through UART was challenging. It was giving several errors. But, finally, after 2 days, we could successfully establish the communication between Node MCU and Arduino. Efforts were spent both on the Arduino code and the Node MCU code. We learned the javascript and HTML for designing a web application to control the robot arm.
 2. The servo motors that we have are not strong enough to pick and place the objects. It just made the sound when provided with the rotation angle commands. Hence, we have incremented the robot arm angle by 5 degrees after every 5msecs.
 
 # Conclusion:
+This ICP was challenging in terms of communication between Node MCU and Arduino. We learned to establish MQTT connection between the Node MCU and the web application. We learned to assemble the robot arm and operate it using the web application.
 
 # Github Links:
 1. [Prerana](https://github.com/preranasam/IoT/wiki/M2_ICP_6_Lesson_6)
