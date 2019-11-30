@@ -1,8 +1,8 @@
 # Introduction:
-This ICP was about designing a robot arm for pick-up items using Arduino, Node MCU, and mobile web-app. 
+This ICP was about designing a robot arm for pick-up items using Arduino, Node MCU, and mobile web-app. We were provided with the robotic arm kit to be assembled and tested.
 
 # Objectives:
-1. Assemble the robotic arm.
+1. Assemble the robotic arm. Test it's operation. 
 2. Write an Arduino code to move the robot arm and pick-up light objects.
 3. Use Node MCU to control the directions through the MQTT protocol.
 
@@ -26,7 +26,9 @@ Our first approach was to assemble the robot arm. We referred the installation g
 2. Write an Arduino code to drive the robot arm. Include the servo.h file to use the servo motor functions.
 3. Declare the servo_rotate, servo_grabber, servo_height, and servo_extender functions. These functions represent different servo motors on the robotic arm.
 4. Use Node MCU to connect with Arduino through Software serial and communicate through MQTT with the mobile arm. Node-MCU will act as an MQTT subscriber.
-5. Design a web application to send commands to the robotic arm. As soon as the app is opened, click on the "Subscribe" button. Subscribing is mandatory to initiate the MQTT connection. slide the extender/rotate/grabber/height slide button in order to send command. Once, the button is slide, it gets locked until the acknowledgment is received from Node MCU that the given command is executed. 
+5. Design a web application to send commands to the robotic arm. As soon as the app is opened, click on the "Subscribe" button. Subscribing is mandatory to initiate the MQTT connection. slide the extender/rotate/grabber/height slide button in order to send command. Once, the button is slide, it gets locked until the acknowledgment is received from Node MCU that the given command is executed. It then publishes the command.
+6. When the Node MCU receives command from the web app, it passes the command in the form of digit to Arduino (as passing a long string was giving errors).
+7. Arduino when commands from Node MCU it moves the respective motor and sends the acknowledgment to the Node MCU. 
 
 # Block Diagram:
 
