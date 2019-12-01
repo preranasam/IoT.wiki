@@ -2,7 +2,7 @@
 This ICP was about designing a robot arm for pick-up items using Arduino, Node MCU, and mobile web-app. We were provided with the robotic arm kit to be assembled and tested.
 
 # Objectives:
-1. Assemble the robotic arm. Test it's operation. 
+1. Assemble the robotic arm. Test its operation. 
 2. Write an Arduino code to move the robot arm and pick-up light objects.
 3. Use Node MCU to control the directions through the MQTT protocol.
 
