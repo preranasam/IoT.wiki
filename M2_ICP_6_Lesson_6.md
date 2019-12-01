@@ -33,6 +33,9 @@ Our first approach was to assemble the robot arm. We referred the installation g
 # Block Diagram:
 ![blockdiagram](https://i.ibb.co/5rStVZf/blockdiagram.png)
 
+# Circuit Diagram:
+![circuit](https://i.ibb.co/3Fgjqmy/circuit.png)
+
 # Output/Video:
 [Robotic_Arm](https://youtu.be/POyIQk-PR-k )
 
