@@ -39,6 +39,8 @@ Our first approach was to assemble the robot arm. We referred the installation g
 # Output/Video:
 [Robotic_Arm](https://youtu.be/POyIQk-PR-k )
 
+[Communication_between_Arduino_Node_MCU](https://youtu.be/heogvhdo2QQ )
+
 # Parameters:
 Hardware/Software used:
 1. Arduino
