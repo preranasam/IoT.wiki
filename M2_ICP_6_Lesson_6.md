@@ -7,7 +7,7 @@ This ICP was about designing a robot arm for pick-up items using Arduino, Node M
 3. Use Node MCU to control the directions through the MQTT protocol.
 
 # Approaches/Methods:
-Our first approach was to assemble the robot arm. We referred the installation guide: [Robot_arm_installtion](https://smallhammer.cc/docs/4dof/). Then we proceeded ahead with the Arduino code for the arm. We later connected the Node MCU for controlling the robot arm.
+Our first approach was to assemble the robot arm. We referred the installation guide: [Robot_arm_installation](https://smallhammer.cc/docs/4dof/). Then we proceeded ahead with the Arduino code for the arm. We later connected the Node MCU for controlling the robot arm.
 
 # Workflow:
 1. Assemble the Robot arm as per the following steps:
