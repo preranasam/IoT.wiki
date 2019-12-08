@@ -46,8 +46,9 @@ We divided our project into two parts. First, Deep learning for classifying the 
 10. Duration and Distance is calculated based on the time. If the distance is less than 20cm, it will indicate that the bin is full.
 
 ## Android App and Deep-learning
-1. We used Google Colaboratory (Colab) to write a python code for deep-learning.
-2. We used Keras MobileNet model and tuned it to work on our dataset by freezing all the layers except the last 5 layers and adding a dense layer at the end.
+1. We used Google Colaboratory (Colab) to write a python code for deep-learning. 
+2. We have used the Waste Classification dataset from Kaggle. Link is provided in the references.
+3. We used Keras MobileNet model and tuned it to work on our dataset by freezing all the layers except the last 5 layers and adding a dense layer at the end.
 2. We then converted this Keras model into 'tflite' to make it work on android seamlessly.
 
 # Circuit Diagram:
@@ -67,9 +68,11 @@ We divided our project into two parts. First, Deep learning for classifying the 
 This project can be further developed to attach a camera on the trash bin and after scanning the garbage, it will automatically detect the type of trash and open the respective lid of the bin. This can be done using Raspberry Pi. Due to short of time, we did not complete this task. We will take this project ahead to build this feature in the future. Also, the 'bin full' message is sent by the NodeMCU to the MQTT broker but we have to further add the feature in the mobile app to receive the message from the trash bin and send an E-mail to indicate bin is full.
 
 # Conclusion:
+Our Trash Classifier project provides accurate results for the classification of trash into recyclable and organic. Around 90-95% prediction accuracy is obtained for organic trash and 80-95% accuracy is obtained for recyclable trash. This helps in automatically classifying the trash and helps eliminates the human error. The project after implementing the future scope with proper mechanical hardware can be used in colleges and public places.
 
 # References:
 1. [SmartGarbagemonitoringsystem](https://www.instructables.com/id/Smart-Garbage-Monitoring-System-Using-Internet-of-/)
 2. [SmartBin](https://www.hackster.io/mohd-shahid/smart-dustbin-using-arduino-c0bb7a)
 3. [Kaggle_waste_classification](https://www.kaggle.com/techsash/waste-classification-data)
+
 
