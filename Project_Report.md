@@ -45,7 +45,7 @@ We divided our project into two parts. First, Deep learning for classifying the 
 9. The trigger Pin is on the HIGH state for 10 microseconds. It reads the echo Pin, and returns the sound wave travel time in microseconds.
 10. Duration and Distance is calculated based on the time. If the distance is less than 20cm, it will indicate that the bin is full.
 
-Android App and Deep-learning:
+## Android App and Deep-learning
 1. We used Google Colaboratory (Colab) to write a python code for deep-learning.
 2. We used Keras MobileNet model and tuned it to work on our dataset by freezing all the layers except the last 5 layers and adding a dense layer at the end.
 2. We then converted this Keras model into 'tflite' to make it work on android seamlessly.
@@ -54,8 +54,6 @@ Android App and Deep-learning:
 ![circuit](https://i.ibb.co/cQ0683c/Circuit-diagram.png)
 
 ![cd](https://i.ibb.co/HK69TvG/circuit-diagram.png)
-
-
 
 # Results and Evaluation:
 [Project_Video_Trash_Classifier](https://youtu.be/upwtJoVaOgY )
@@ -68,7 +66,10 @@ Android App and Deep-learning:
 # Future Work:
 This project can be further developed to attach a camera on the trash bin and after scanning the garbage, it will automatically detect the type of trash and open the respective lid of the bin. This can be done using Raspberry Pi. Due to short of time, we did not complete this task. We will take this project ahead to build this feature in the future. Also, the 'bin full' message is sent by the NodeMCU to the MQTT broker but we have to further add the feature in the mobile app to receive the message from the trash bin and send an E-mail to indicate bin is full.
 
-#Conclusion:
+# Conclusion:
 
 # References:
+1. [SmartGarbagemonitoringsystem](https://www.instructables.com/id/Smart-Garbage-Monitoring-System-Using-Internet-of-/)
+2. [SmartBin](https://www.hackster.io/mohd-shahid/smart-dustbin-using-arduino-c0bb7a)
+3. [Kaggle_waste_classification](https://www.kaggle.com/techsash/waste-classification-data)
 
