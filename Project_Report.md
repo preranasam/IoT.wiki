@@ -1,20 +1,42 @@
-Title: Trash Classifier
+# Title: Trash Classifier
 
-Abstract:
+# Abstract:
+Waste management is critical to maintain proper hygiene in our surrounding. In many public places such as college cafeterias, movie theaters, bus/railway stations, etc, the trash is not properly categorized which causes the difficulty for garbage management. So in this project, we aim to build a smart trash classifier to categorize trash.
+To implement this project, we train a deep-learning model to detect the type of trash. With Android Studio we build an android APP. Our users just need to take a picture of the waste and the APP then detects the type of waste and publishes it with the MQTT broker, NodeMCU then opens the organic or recycle trash bin lid according to the message it receives. So our users can throw the trash to the right trash bin without thinking about the category of the trash. We also attached an ultrasonic sensor to detect if the trash bin is full.
+This project has two features. The first feature will distinguish between the type of garbage after scanning the object and the second feature will detect when the garbage bin is full and send an indication to the mobile app. Our smart trash bin makes the trash category easier and more convenient to our users. It will help us sort the waste to proper categories.
 
-Introduction:
+# Introduction:
+Recycling is important to prevent the elements like plastic from deteriorating the environment. Because waste management impacts the health and environment of our society. If waste is sorted into proper categories like 1. organic waste and 2. recyclable waste it will be easy to recycle recyclable materials and dispose of the organic waste to generate compost.
+We got this motivation after observing in the college cafeteria that the students throw the trash into bins without looking at the appropriate category. They throw all the waste items into a single bin. This is cumbersome for the garbage management system to sort the items after collecting the trash. Hence, a smart system will help people to dispose of the waste into proper bins. This will lead to proper recycling of waste and organic waste can be processed to create biofuels and compost.
+Our goal is to implement a smart trash detector to make the garbage management system more effective. Our object is to build a basic model which will first sort the trash into just two categories. Based on the type of trash it will detect its type and indicates the smart bin the lid to be opened for discarding the item. The second objective is to detect whether the bin is full or not and indicate the management system with a notification indicating the need to empty the bin if the bin is full.
 
-Literature Review/Background Study:
+# Literature Review/Background Study:
+## Android Studio
+Android Studio is the integrated development environment (IDE) for Google's Android operating system which provides drag and drop UI development. It is built on JetBrains' IntelliJ IDEA software and designed for Android application development. Language used is majorly Java. We used Android Studio to develop an Android APP for garbage classification. We studied how to develop the APP and design its UI. We also studied to communicate with MQTT protocol with the MQTT broker.
 
-Methodology:
+## MQTT ( Message Queuing Telemetry Transport) 
+We learned MQTT in ICP 6 of Module 1. With MQTT trash bin can communicate with mobile APP in an efficient, fast and reliable manner through publishing/subscribing message using the MQTT broker. Mobile APP detects the type of trash and the trash bin opens the organic or recycle trash bin lid according to the message it receives.
+* MQTT actually stands for Message Queueing Telemetry Transport.
+* It is an example of a publish/subscribe system (usually shortened to pub/sub system) which lets sensors publish updates that all delivered to client subscribed to that sensor.
+* MQTT uses a topic model allowing publishers (e.g. sensors) to create topics and publish data to the topics equally,
+* Subscribers subscribing to a topic will receive asynchronous notification of data posted to the topic.
+* The MQTT protocol, apart from being asynchronous, is also lightweight and doesn’t have as high an overhead as HTTP; which for resource-constrained devices is often an important advantage.
 
-Circuit Diagram:
+## NodeMCU
+NodeMCU is an open-source microcontroller with an in-built ESP8266 Wifi module. Arduino IDE supports NodeMCU for uploading the sketch to the hardware. It supports the IoT MQTT protocol and best for projects with less input/outputs. We only have to operate 2 servos and interface an ultrasonic sensor to it. So we decided to use NODEMCU in our project. 
 
-Results and Evaluation:
+# Methodology:
+We divided our project into two parts. First, Deep learning for classifying the type of trash. Second, the hardware part, which will get activated after the type of bin is detected.
+Node MCU and Trash Hardware
 
-Project Review and Screens:
+# Circuit Diagram:
 
-Conclusion and Future Work:
+# Results and Evaluation:
+[Project_Video_Trash_Classifier](https://youtu.be/upwtJoVaOgY )
 
-References:
+# Project Review and Screens:
+
+# Conclusion and Future Work:
+
+# References:
 
