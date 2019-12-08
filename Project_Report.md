@@ -46,7 +46,8 @@ We divided our project into two parts. First, Deep learning for classifying the 
 10. Duration and Distance is calculated based on the time. If the distance is less than 20cm, it will indicate that the bin is full.
 
 Android App and Deep-learning:
-1. We used Keras MobileNet model and tuned it to work on our dataset by freezing all the layers except the last 5 layers and adding a dense layer at the end.
+1. We used 'colab' to write a python code for deep-learning.
+2. We used Keras MobileNet model and tuned it to work on our dataset by freezing all the layers except the last 5 layers and adding a dense layer at the end.
 2. We then converted this Keras model into 'tflite' to make it work on android seamlessly.
 
 # Circuit Diagram:
