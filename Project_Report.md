@@ -3,7 +3,7 @@
 # Abstract:
 Waste management is critical to maintain proper hygiene in our surrounding. In many public places such as college cafeterias, movie theaters, bus/railway stations, etc, the trash is not properly categorized which causes the difficulty for garbage management. So in this project, we aim to build a smart trash classifier to categorize trash.
 To implement this project, we train a deep-learning model to detect the type of trash. With Android Studio we build an android APP. Our users just need to take a picture of the waste and the APP then detects the type of waste and publishes it with the MQTT broker, NodeMCU then opens the organic or recycle trash bin lid according to the message it receives. So our users can throw the trash to the right trash bin without thinking about the category of the trash. We also attached an ultrasonic sensor to detect if the trash bin is full.
-This project has two features. The first feature will distinguish between the type of garbage after scanning the object and the second feature will detect when the garbage bin is full and send an indication to the mobile app. Our smart trash bin makes the trash category easier and more convenient to our users. It will help us sort the waste to proper categories.
+This project has two features. The first feature will distinguish between the type of garbage after scanning the object and the second feature will detect when the garbage bin is full and send an indication to the mobile app. Our smart trash bin makes the trash category easier and more convenient for our users. It will help us sort the waste into proper categories.
 
 # Introduction:
 Recycling is important to prevent the elements like plastic from deteriorating the environment. Because waste management impacts the health and environment of our society. If waste is sorted into proper categories like 1. organic waste and 2. recyclable waste it will be easy to recycle recyclable materials and dispose of the organic waste to generate compost.
@@ -16,7 +16,7 @@ Android Studio is the integrated development environment (IDE) for Google's Andr
 
 ## MQTT ( Message Queuing Telemetry Transport) 
 We learned MQTT in ICP 6 of Module 1. With MQTT trash bin can communicate with mobile APP in an efficient, fast and reliable manner through publishing/subscribing message using the MQTT broker. Mobile APP detects the type of trash and the trash bin opens the organic or recycle trash bin lid according to the message it receives.
-* MQTT actually stands for Message Queueing Telemetry Transport.
+* MQTT stands for Message Queuing Telemetry Transport.
 * It is an example of a publish/subscribe system (usually shortened to pub/sub system) which lets sensors publish updates that all delivered to client subscribed to that sensor.
 * MQTT uses a topic model allowing publishers (e.g. sensors) to create topics and publish data to the topics equally,
 * Subscribers subscribing to a topic will receive asynchronous notification of data posted to the topic.
@@ -27,7 +27,27 @@ NodeMCU is an open-source microcontroller with an in-built ESP8266 Wifi module. 
 
 # Methodology:
 We divided our project into two parts. First, Deep learning for classifying the type of trash. Second, the hardware part, which will get activated after the type of bin is detected.
-Node MCU and Trash Hardware
+## Trash Hardware
+1. We designed a trash box for demo purpose using a normal packaging box with two lids. 
+2. We divided that box into 2 compartments for 1. organic and 2. Recyclable trash.
+3. We attached the servo motors for each lid and connected the servos to the NodeMCU controller. We connected two sticks to the servos in order to open the lid.
+4. We also connected an ultrasonic sensor to NodeMCU and attached it at the top of the trash bin.
+
+## Node MCU 
+1. We did the hardware connections as per the circuit diagram to connect NodeMCU with the servos and ultrasonic sensor.
+2. Developed a sketch for NodeMCU for receiving messages from mobile APP through MQTT and activating the respective servo motor. 
+3. Install and include the servo.h library for interfacing the servo motors, ESP8266WiFi.h for WiFi connectivity, PubSubClient.h for MQTT protocol.
+4. Declare the MQTT server. We have used Hive MQ broker "broker.mqttdashboard.com".  
+5. Connect the WiFi using SSID and password using the Setup_WiFi function.
+6. Call the 'client.setServer' function. Port used is 1883. Call the 'client.setCallback' for listening and receiving the MQTT message.
+7. In the loop, check if the client is connected and call the reconnect function. In the 'reconnect' function once, the client is connected, subscribe to the MQTT topic. We have named our topic 'iot_project_trash/bin'. The NodeMCU will receive messages until it is subscribed to the topic. 
+8. Then, we have used the digital pins to interface the ultrasonic sensor's pins, 'echo' and 'trigger'.
+9. The trigger Pin is on the HIGH state for 10 microseconds. It reads the echo Pin, and returns the sound wave travel time in microseconds.
+10. Duration and Distance is calculated based on the time. If the distance is less than 20cm, it will indicate that the bin is full.
+
+Android App and Deep-learning:
+1. We used Keras MobileNet model and tuned it to work on our dataset by freezing all the layers except the last 5 layers and adding a dense layer at the end.
+2. We then converted this Keras model into 'tflite' to make it work on android seamlessly.
 
 # Circuit Diagram:
 
