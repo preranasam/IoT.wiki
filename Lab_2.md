@@ -2,7 +2,7 @@
 Raspberry Pi based Keyword frequency detection system
 
 # Introduction
-This lab was about creating a Raspberry Pi system to detect keywords from .wav file. If the sentence has a keyword repeated 4 times in the sentence, it will count it and display the number of times the keyword has occurred. We will be using SpeechRecognisition package. Recognizing speech requires audio input, and SpeechRecognition makes retrieving this input really easy. Instead of having to build scripts for accessing microphones and processing audio files from scratch, SpeechRecognition will have you up and running in just a few minutes.
+This lab was about creating a Raspberry Pi system to detect keywords from .wav file. If the sentence has a keyword repeated 4 times in the sentence, it will count it and display the number of times the keyword has occurred. We will be using SpeechRecognisition package. Recognizing speech requires audio input, and SpeechRecognition makes retrieving this input easy. Instead of having to build scripts for accessing microphones and processing audio files from scratch, SpeechRecognition will have you up and running in just a few minutes.
 The SpeechRecognition library acts as a wrapper for several popular speech APIs and is thus extremely flexible. One of these—the Google Web Speech API—supports a default API key that is hard-coded into the SpeechRecognition library. That means you can get off your feet without having to sign up for a service.
 
 # Objective
