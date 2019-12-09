@@ -25,14 +25,18 @@ Our first approach was to find an appropriate .wav file. Then convert it into te
 8. Process the string to count the keywords and display it on screen.
 9. To record the audio using a microphone, use Microphone() class of speech_recognition. 
 10. Use Listen() class to record the live audio. 
+11. We have used lcddriver() library to interface LCD with Raspberry Pi and display the frequency of words on it. We require to install 'sudo apt install python-smbus' and use the lcddriver.py and i2cdriver.py files. We also require to enable the I2C support in Raspberry Pi.
 
-# Block Diagram
+# Circuit Diagram
+![cd](https://i.ibb.co/5Fw653R/result1.png)  ![cd2](https://i.ibb.co/2NDwp3K/result2.png)
 
 # Video
+[RaspberryPi_based_Speech_Frequency_Detection](https://youtu.be/90YdmCwjRNM )
 
 # Parameters
 
 # Evaluation and Discussion
+Initially we were facing issues with the installations of different libraries. We then 
 
 # Conclusion
 
