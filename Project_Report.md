@@ -59,7 +59,7 @@ We divided our project into two parts. First, Deep learning for classifying the 
 ![cd](https://i.ibb.co/HK69TvG/circuit-diagram.png)
 
 # Results and Evaluation:
-[Project_Video_Trash_Classifier](https://youtu.be/upwtJoVaOgY )
+Project Video: [Project_Video_Trash_Classifier](https://youtu.be/upwtJoVaOgY )
 
 We initially were struggling with the integration of the mobile APP with the NodeMCU due to short of time. Later we studied the MQTT protocol transfer from APP to NodeMCU using the Hive MQ broker at backend. The MQTT publish from NodeMCU to the mobile APP is pending but the message is received by Hive MQ successfully when the trash bin is full and requires to be emptied.
 
