@@ -59,6 +59,17 @@ We divided our project into two parts. First, Deep learning for classifying the 
 # Results and Evaluation:
 [Project_Video_Trash_Classifier](https://youtu.be/upwtJoVaOgY )
 
+We initially were struggling with the integration of the mobile APP with the NodeMCU due to short of time. Later we studied the MQTT protocol transfer from APP to NodeMCU using the Hive MQ broker at backend. The MQTT publish from NodeMCU to the mobile APP is pending but the message is received by Hive MQ successfully when the trash bin is full and requires to be emptied.
+
+![hive](https://i.ibb.co/yfSyvjs/bin-full-hive.png)
+
+Prediction Accuracy:
+1. Tomato: 94%
+2. Potato: 95%
+3. Gel bottle: 94.6%
+4. Chocolate wrapper: 74%
+5. Apple: 85%
+6. Insulation Tape: 99%
 # Project Review and Screens:
 ![potato](https://i.ibb.co/zJb7W9h/result1.png) ![tomato](https://i.ibb.co/XxSf4GQ/result2.png)
 
