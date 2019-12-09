@@ -1,3 +1,6 @@
+# Title
+Raspberry Pi based Keyword frequency detection system
+
 # Introduction
 This lab was about creating a Raspberry Pi system to detect keywords from .wav file. If the sentence has a keyword repeated 4 times in the sentence, it will count it and display the number of times the keyword has occurred. We will be using SpeechRecognisition package. Recognizing speech requires audio input, and SpeechRecognition makes retrieving this input really easy. Instead of having to build scripts for accessing microphones and processing audio files from scratch, SpeechRecognition will have you up and running in just a few minutes.
 The SpeechRecognition library acts as a wrapper for several popular speech APIs and is thus extremely flexible. One of these—the Google Web Speech API—supports a default API key that is hard-coded into the SpeechRecognition library. That means you can get off your feet without having to sign up for a service.
@@ -25,7 +28,7 @@ Our first approach was to find an appropriate .wav file. Then convert it into te
 8. Process the string to count the keywords and display it on screen.
 9. To record the audio using a microphone, use Microphone() class of speech_recognition. 
 10. Use Listen() class to record the live audio. 
-11. We have used lcddriver() library to interface LCD with Raspberry Pi and display the frequency of words on it. We require to install 'sudo apt install python-smbus' and use the lcddriver.py and i2cdriver.py files. We also require to enable the I2C support in Raspberry Pi.
+11. We have used lcddriver() library to interface LCD with Raspberry Pi and display the frequency of words on it. We require to install 'sudo apt install python-smbus' and use the 'lcddriver.py' and 'i2cdriver.py' files. We also require to enable the I2C support in Raspberry Pi.
 
 # Circuit Diagram
 ![cd](https://i.ibb.co/5Fw653R/result1.png)  ![cd2](https://i.ibb.co/2NDwp3K/result2.png)
@@ -34,11 +37,13 @@ Our first approach was to find an appropriate .wav file. Then convert it into te
 [RaspberryPi_based_Speech_Frequency_Detection](https://youtu.be/90YdmCwjRNM )
 
 # Parameters
+As per video and workflow
 
 # Evaluation and Discussion
-Initially we were facing issues with the installations of different libraries. We then 
+Initially, we were facing issues with the installations of different libraries. We then were able to run the python script for conversion. We also faced problems with the lcddriver() for interfacing the LCD. But, then we used all the required files for LCD and placed them in the same folder as that of the code. Using a microphone was tricky as it was giving various errors. 
 
 # Conclusion
+Through this Lab assignment, we learned how to use the Google Speech Recognition class for converting the audio into text. Interfacing a microphone and counting the frequency of keywords in live audio was tricky.
 
 # Github Links:
 1. [Prerana](https://github.com/preranasam/IoT/wiki/Lab_2)
