@@ -88,4 +88,10 @@ Our Trash Classifier project provides accurate results for the classification of
 2. [SmartBin](https://www.hackster.io/mohd-shahid/smart-dustbin-using-arduino-c0bb7a)
 3. [Kaggle_waste_classification](https://www.kaggle.com/techsash/waste-classification-data)
 
+# Github Links:
+1. [Prerana](https://github.com/preranasam/IoT/wiki/Project_Report)
+2. [Zeal](https://github.com/zealpatel1990/iot_fall_2019/wiki)
+3. [Ashish](https://github.com/akkipant/IoT-Fall-2019/wiki)
+4. [Li](https://github.com/sflcoder/IoT/wiki)
+
 
