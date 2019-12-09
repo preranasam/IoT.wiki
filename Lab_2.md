@@ -36,8 +36,14 @@ Our first approach was to find an appropriate .wav file. Then convert it into te
 # Video
 [RaspberryPi_based_Speech_Frequency_Detection](https://youtu.be/90YdmCwjRNM )
 
-# Parameters
-As per video and workflow
+# Parameters/Output
+1. Using .wav file
+
+![op](https://i.ibb.co/Jsbhz7M/rasp-op1.png)
+
+2. Using Microphone
+
+![op2](https://i.ibb.co/C1y34vf/rapb-op2.png)
 
 # Evaluation and Discussion
 Initially, we were facing issues with the installations of different libraries. We then were able to run the python script for conversion. We also faced problems with the lcddriver() for interfacing the LCD. But, then we used all the required files for LCD and placed them in the same folder as that of the code. Using a microphone was tricky as it was giving various errors. 
