@@ -48,8 +48,10 @@ We divided our project into two parts. First, Deep learning for classifying the 
 ## Android App and Deep-learning
 1. We used Google Colaboratory (Colab) to write a python code for deep-learning. 
 2. We have used the Waste Classification dataset from Kaggle. Link is provided in the references.
-3. We used Keras MobileNet model and tuned it to work on our dataset by freezing all the layers except the last 5 layers and adding a dense layer at the end.
-2. We then converted this Keras model into 'tflite' to make it work on android seamlessly.
+3. We used Keras MobileNet model and trained it to work on our dataset from Kaggle by freezing all the layers except the last 5 layers and adding a dense layer at the end.
+4. We then converted this modified Keras model into a compressed flat buffer with the TensorFlow Lite Converter (tflite) to make it work on android seamlessly. 
+5. In Android Studio, we created the APP layout first and then deployed the tflite file into the device.
+6. After, running the prediction algorithm, the message is published to the MQTT broker (Hive MQ).
 
 # Circuit Diagram:
 ![circuit](https://i.ibb.co/cQ0683c/Circuit-diagram.png)
